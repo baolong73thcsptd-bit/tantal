@@ -1,0 +1,1904 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TANTALUM (Ta - 73) — Chịu Nhiệt 3.017 °C, Tụ Điện Ta₂O₅ &amp; Trơ Hóa Học</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        slate: {
+                            950: '#020617',
+                        },
+                        ta73: {
+                            steel: '#38bdf8',
+                            cyan: '#0ea5e9',
+                            violet: '#818cf8',
+                            amber: '#f59e0b',
+                        }
+                    },
+                    boxShadow: {
+                        'ta73-cap': '0 0 28px rgba(56, 189, 248, 0.34), 0 0 56px rgba(129, 140, 248, 0.16)',
+                        'ta73-thermal': '0 0 28px rgba(245, 158, 11, 0.34), 0 0 56px rgba(56, 189, 248, 0.16)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Lưới tọa độ khoa học mờ trên nền slate-950 */
+        .scientific-grid {
+            background-color: #020617;
+            background-image:
+                linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(129, 140, 248, 0.045) 1px, transparent 1px);
+            background-size: 36px 36px;
+        }
+
+        /* Thẻ kính mờ chuẩn phòng thí nghiệm hiện đại */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+    </style>
+</head>
+<body class="scientific-grid text-slate-200 font-sans antialiased selection:bg-sky-500/30 selection:text-sky-200 overflow-x-hidden">
+
+    <!-- Ánh sáng nền xanh thép/ngọc lam tụ điện Ta₂O₅, tím chịu nhiệt & hổ phách -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-44 -left-44 w-[32rem] h-[32rem] bg-sky-500/14 rounded-full blur-3xl"></div>
+        <div class="absolute top-1/3 -right-44 w-[36rem] h-[36rem] bg-indigo-500/12 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-1/4 w-[28rem] h-[28rem] bg-amber-500/10 rounded-full blur-3xl"></div>
+    </div>
+
+    <!-- 1. THANH ĐIỀU HƯỚNG DÍNH PHÍA TRÊN -->
+    <nav class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/85 border-b border-sky-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-3">
+                <!-- Huy hiệu thương hiệu Ta-73 · TANTALUM -->
+                <a href="#overview" class="flex items-center gap-3 group flex-shrink-0">
+                    <span class="px-2.5 h-9 rounded-xl bg-gradient-to-br from-sky-400 via-indigo-300 to-amber-300 flex items-center justify-center text-slate-950 font-mono font-extrabold text-sm shadow-ta73-cap group-hover:scale-105 transition-transform">
+                        73 Ta
+                    </span>
+                    <div class="flex flex-col">
+                        <span class="font-bold tracking-wider text-white text-sm sm:text-base leading-none">
+                            Ta-73 · TANTALUM
+                        </span>
+                        <span class="text-[10px] font-mono text-sky-300 tracking-widest mt-0.5">
+                            ¹⁸¹Ta (~99,988%) • [Xe] 4f¹⁴ 5d³ 6s² • 3.017 °C • Ta₂O₅
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Các liên kết cuộn mượt -->
+                <div class="hidden md:flex items-center space-x-5 text-sm font-medium text-slate-300">
+                    <a href="#overview" class="hover:text-sky-300 transition-colors">Tổng quan</a>
+                    <a href="#atom" class="hover:text-indigo-300 transition-colors">Nguyên tử ¹⁸¹Ta</a>
+                    <a href="#properties" class="hover:text-sky-300 transition-colors">Tính chất &amp; Phổ</a>
+                    <a href="#lab" class="px-3.5 py-1.5 rounded-xl bg-sky-500/15 border border-sky-400/40 text-sky-200 hover:bg-sky-500/25 hover:shadow-ta73-cap transition-all flex items-center gap-1.5">
+                        <i data-lucide="flask-conical" class="w-4 h-4 text-sky-300"></i> Phòng thí nghiệm
+                    </a>
+                    <a href="#applications" class="hover:text-amber-300 transition-colors">Ứng dụng</a>
+                    <a href="#quiz" class="hover:text-indigo-300 transition-colors">Trắc nghiệm</a>
+                </div>
+
+                <!-- Nút nhảy nhanh trên thiết bị di động -->
+                <div class="md:hidden">
+                    <a href="#lab" class="px-3 py-1.5 rounded-lg bg-sky-500/15 border border-sky-400/40 text-sky-200 text-xs font-mono">
+                        Lab Ta-73
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION & THẺ TUẦN HOÀN TƯƠNG TÁC Ta - 73 -->
+    <header id="overview" class="relative z-10 pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-800/80 scroll-mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <!-- Nội dung giới thiệu & các thẻ chỉ số nhanh -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full glass-card border border-sky-500/35 text-xs font-mono">
+                        <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+                        <span class="text-sky-300">Nguyên tố chuyển tiếp · Nhóm 5 · Chu kỳ 6</span>
+                        <span class="text-slate-600">•</span>
+                        <span class="text-indigo-300">CHỊU NHIỆT ~3.017 °C</span>
+                        <span class="text-slate-600">•</span>
+                        <span class="text-amber-300">TỤ ĐIỆN Ta₂O₅ &amp; TRƠ HÓA HỌC</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-sky-300 via-indigo-300 to-amber-300">
+                            Tantalum (Ta)
+                        </span>
+                        <span class="block text-xl sm:text-3xl lg:text-4xl font-semibold text-slate-300 mt-2">
+                            Kim loại chịu nhiệt siêu cao, trơ hóa học &amp; tụ điện điện dung lớn
+                        </span>
+                    </h1>
+
+                    <p class="text-slate-300/90 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        Tantalum (số nguyên tử <span class="font-mono text-sky-300 font-semibold">Z = 73</span>, cấu hình electron <span class="font-mono text-sky-300 font-semibold">[Xe] 4f¹⁴ 5d³ 6s²</span>) là kim loại chuyển tiếp Nhóm 5 có <strong class="text-amber-300">nhiệt độ nóng chảy cực cao (~3.017 °C)</strong>, <strong class="text-sky-300">khả năng chống ăn mòn vượt trội</strong> nhờ lớp màng oxit thụ động <strong class="text-indigo-300">Ta₂O₅</strong> dày đặc, bền vững và <strong class="text-sky-300">điện dung riêng lớn</strong> trong tụ điện rắn cho vi điện tử, hàng không vũ trụ và thiết bị hóa chất.
+                    </p>
+
+                    <!-- Nút hành động -->
+                    <div class="flex flex-wrap gap-4 pt-1">
+                        <a href="#lab" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-sky-400 via-indigo-300 to-amber-300 text-slate-950 font-bold text-sm sm:text-base shadow-ta73-cap hover:scale-[1.02] transition-all flex items-center gap-2">
+                            <i data-lucide="flask-conical" class="w-4 h-4"></i> Mở Phòng Thí Nghiệm (Tụ Ta₂O₅ &amp; Nhiệt/Trơ)
+                        </a>
+                        <a href="#atom" class="px-6 py-3.5 rounded-xl glass-card border border-indigo-400/40 hover:border-indigo-400 text-indigo-200 font-semibold text-sm sm:text-base transition-all flex items-center gap-2">
+                            <i data-lucide="atom" class="w-4 h-4 text-indigo-400"></i> Mô Hình Nguyên Tử ¹⁸¹Ta
+                        </a>
+                    </div>
+
+                    <!-- 6 thẻ KPI chuẩn của Tantalum -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 pt-4">
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-sky-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Khối lượng nguyên tử</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-sky-300 mt-1.5">~180,948 u</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Z = 73 · Nhóm 5</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-indigo-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Cấu hình electron</div>
+                            <div class="text-[11px] font-mono font-extrabold text-indigo-300 mt-1.5">[Xe] 4f¹⁴ 5d³ 6s²</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">K:2 L:8 M:18 N:32 O:11 P:2</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-sky-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Khối lượng riêng</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-sky-300 mt-1.5">~16,69 g/cm³</div>
+                            <div class="text-[10px] text-sky-200/80 mt-0.5">Mật độ cao</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-amber-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Nhiệt độ nóng chảy</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-amber-300 mt-1.5">~3.017 °C</div>
+                            <div class="text-[10px] text-amber-200/80 mt-0.5">Siêu chịu nhiệt</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-amber-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Nhiệt độ sôi</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-amber-300 mt-1.5">~5.458 °C</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Bay hơi rất cao</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-indigo-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Đồng vị phổ biến</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-white mt-1.5">¹⁸¹Ta ~99,988%</div>
+                            <div class="text-[10px] text-indigo-300 mt-0.5">Đồng vị bền chủ đạo</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ nguyên tố tuần hoàn tương tác Ta - 73 -->
+                <div class="lg:col-span-4 flex justify-center lg:justify-end">
+                    <div id="ta73PeriodicCard" role="button" tabindex="0"
+                        title="Nhấp hoặc dùng nút chuyển đổi để đổi giữa Chế độ A: Tụ điện Ta₂O₅ & Vi điện tử và Chế độ B: Chịu nhiệt 3.017 °C & Trơ hóa học"
+                        class="relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card border-2 border-sky-400/65 shadow-ta73-cap transition-all duration-500 hover:scale-[1.02]">
+
+                        <div class="flex justify-between items-start">
+                            <span id="cardZ73" class="font-mono text-4xl font-extrabold text-sky-300 transition-colors">73</span>
+                            <div class="text-right">
+                                <span id="cardModeBadge73" class="inline-block px-2.5 py-0.5 rounded-full bg-sky-500/20 text-sky-200 font-mono text-[11px] border border-sky-400/40 transition-all">
+                                    Chế độ A: Tụ điện Ta₂O₅ &amp; Vi điện tử
+                                </span>
+                                <div class="text-xs font-mono text-slate-400 mt-1.5">2, 8, 18, 32, 11, 2 • Nhóm 5</div>
+                            </div>
+                        </div>
+
+                        <div class="my-6 text-center">
+                            <div id="cardSymbolTa73" class="text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-sky-200 to-indigo-300 drop-shadow-[0_0_20px_rgba(56,189,248,0.65)] transition-all duration-500">
+                                Ta
+                            </div>
+                            <div class="text-xl font-bold tracking-widest text-white uppercase mt-2">
+                                Tantalum
+                            </div>
+                            <div id="cardSub73" class="text-xs font-mono text-sky-300 mt-1.5">
+                                Màng oxit điện môi Ta₂O₅ bền • Dòng rò thấp • Tụ rắn siêu nhỏ gọn
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-slate-800 flex justify-between items-center font-mono text-xs">
+                            <div>
+                                <span class="text-slate-400 block text-[10px]">Khối lượng nguyên tử</span>
+                                <span class="text-white font-bold text-sm">~180,948 u</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-slate-400 block text-[10px]">Thông số trọng tâm</span>
+                                <span id="cardMeta73" class="text-sky-300 font-bold text-sm">Ta₂O₅ • ¹⁸¹Ta ~99,988%</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 flex items-center justify-between gap-2 pt-3 border-t border-slate-800/70">
+                            <span class="text-[11px] font-mono text-slate-400">Chuyển chế độ thẻ:</span>
+                            <button type="button" id="toggleTa73CardBtn"
+                                class="px-3 py-1.5 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/45 text-sky-200 font-mono text-[11px] font-bold flex items-center gap-1.5 transition-all cursor-pointer">
+                                <i data-lucide="repeat" class="w-3.5 h-3.5 text-sky-300"></i>
+                                <span id="toggleTa73CardLabel">Đổi sang Chế độ B</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG CHÍNH -->
+    <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-24">
+
+        <!-- SECTION 2 (#atom) — MÔ HÌNH NGUYÊN TỬ ¹⁸¹Ta TƯƠNG TÁC (HTML5 CANVAS) -->
+        <section id="atom" class="scroll-mt-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                        <span class="w-2 h-8 rounded-full bg-gradient-to-b from-sky-400 to-indigo-400 shadow-ta73-cap"></span>
+                        Mô Hình Nguyên Tử Tantalum-181 (¹⁸¹Ta) Tương Tác
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-1">
+                        Hạt nhân đồng vị bền phổ biến <span class="text-sky-300 font-mono">¹⁸¹Ta (~99,988%)</span> gồm <span class="text-sky-400 font-mono">73 proton</span> và <span class="text-slate-200 font-mono">108 neutron</span> dao động nhiệt nhẹ tại tâm, bao quanh bởi <span class="text-indigo-300 font-mono">73 electron</span> trên 6 lớp vỏ (<span class="font-mono text-white">K:2, L:8, M:18, N:32, O:11, P:2</span>), làm nổi bật các electron hóa trị/d <span class="font-mono text-sky-300">5d³</span> và <span class="font-mono text-amber-300">6s²</span> nằm ngoài phân lớp <span class="font-mono text-indigo-300">4f¹⁴</span> đã lấp đầy.
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-slate-300 glass-card px-3.5 py-2 rounded-xl border border-slate-800">
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-sky-400 inline-block"></span> Proton (73)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 inline-block"></span> Neutron (108)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block shadow-[0_0_8px_#f59e0b]"></span> Hóa trị 5d³ &amp; 6s²</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 glass-card border border-slate-800 rounded-3xl p-4 sm:p-6">
+                <!-- Khung Canvas Nguyên tử Ta-181 -->
+                <div class="lg:col-span-8 relative rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden flex items-center justify-center min-h-[420px] sm:min-h-[520px]" id="ta73-atom-wrapper">
+                    <canvas id="ta73AtomCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- HUD thông tin nguyên tử -->
+                    <div class="absolute top-3 left-3 pointer-events-none font-mono text-[11px] sm:text-xs bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 space-y-0.5">
+                        <div class="text-slate-300">HẠT NHÂN: <span class="text-sky-300">¹⁸¹Ta (73p + 108n) • ~99,988%</span></div>
+                        <div id="ta73ValenceHud" class="text-amber-300">HÓA TRỊ 5d³ &amp; 6s² (NGOÀI 4f¹⁴) • XUNG ĐIỆN MÔI &amp; PHOTON: ĐANG BẬT</div>
+                    </div>
+                </div>
+
+                <!-- Bảng điều khiển & phân bố từng lớp vỏ tương tác -->
+                <div class="lg:col-span-4 flex flex-col justify-between space-y-4 bg-slate-900/90 p-5 rounded-2xl border border-slate-800">
+                    <div class="space-y-3.5">
+                        <div class="flex items-center justify-between border-b border-slate-800 pb-2.5">
+                            <h3 class="font-bold text-white text-lg flex items-center gap-2">
+                                <i data-lucide="sliders" class="w-4 h-4 text-sky-400"></i> Điều Khiển Nguyên Tử
+                            </h3>
+                            <div class="flex items-center gap-1.5">
+                                <button type="button" id="ta73BurstBtn" title="Phát xung điện môi &amp; photon"
+                                    class="px-2.5 py-1.5 rounded-xl bg-amber-500/20 border border-amber-400/40 text-amber-200 font-mono text-xs font-bold hover:bg-amber-500/30 transition-all flex items-center gap-1 cursor-pointer">
+                                    <i data-lucide="zap" class="w-3.5 h-3.5 text-amber-300"></i>
+                                    <span>Xung điện môi &amp; photon</span>
+                                </button>
+                                <button type="button" id="ta73PlayPauseBtn"
+                                    class="px-3 py-1.5 rounded-xl bg-sky-500/20 border border-sky-400/40 text-sky-200 font-mono text-xs font-bold hover:bg-sky-500/30 transition-all flex items-center gap-1.5 cursor-pointer">
+                                    <i id="ta73PlayPauseIcon" data-lucide="pause" class="w-3.5 h-3.5"></i>
+                                    <span id="ta73PlayPauseText">Tạm dừng</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Thanh trượt tốc độ quay (0.2x đến 3.0x) -->
+                        <div>
+                            <div class="flex justify-between text-sm mb-1.5">
+                                <label for="ta73SpeedSlider" class="text-slate-300 font-medium">Tốc độ quay electron</label>
+                                <span id="ta73SpeedValue" class="font-mono text-sky-400 font-bold">1.0x</span>
+                            </div>
+                            <input type="range" id="ta73SpeedSlider" min="0.2" max="3.0" step="0.1" value="1.0"
+                                class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-sky-400">
+                        </div>
+
+                        <!-- Bật/tắt đường quỹ đạo -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Đường quỹ đạo</div>
+                                <div class="text-[11px] text-slate-400">6 vòng quỹ đạo K → P</div>
+                            </div>
+                            <button type="button" id="toggleTa73OrbitsBtn" aria-pressed="true"
+                                class="relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-sky-400 transition-colors duration-200">
+                                <span id="toggleTa73OrbitsKnob" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-slate-950 shadow transition duration-200 translate-x-5"></span>
+                            </button>
+                        </div>
+
+                        <!-- Bật/tắt làm nổi bật hóa trị 5d³ & 6s² và hiệu ứng xung điện môi & photon -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-amber-500/30">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Hóa trị 5d³ &amp; 6s² + Xung điện môi &amp; photon</div>
+                                <div class="text-[11px] text-slate-400">Ngoài phân lớp 4f¹⁴ bão hòa</div>
+                            </div>
+                            <button type="button" id="toggleTa73ValenceBtn" aria-pressed="true"
+                                class="relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-amber-400 transition-colors duration-200">
+                                <span id="toggleTa73ValenceKnob" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-slate-950 shadow transition duration-200 translate-x-5"></span>
+                            </button>
+                        </div>
+
+                        <!-- Chuyển góc nhìn 2D / 3D -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Góc nhìn 2D / 3D</div>
+                                <div class="text-[11px] text-slate-400">Mặt phẳng hoặc không gian 3D</div>
+                            </div>
+                            <button type="button" id="toggleTa733DBtn"
+                                class="px-3 py-1 rounded-lg bg-indigo-500/20 border border-indigo-400/40 text-indigo-200 font-mono text-xs font-bold hover:bg-indigo-500/30 transition-all cursor-pointer">
+                                Góc nhìn: 3D
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Bảng phân bố từng lớp vỏ tương tác (K:2, L:8, M:18, N:32, O:11, P:2) -->
+                    <div class="p-3.5 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+                        <div class="flex justify-between items-center text-xs font-mono">
+                            <span class="text-slate-400 uppercase">Phân bố từng lớp vỏ</span>
+                            <span class="text-sky-300 font-bold">4f¹⁴ 5d³ 6s² • Tổng 73 e⁻</span>
+                        </div>
+                        <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5 text-center font-mono">
+                            <button type="button" data-ta-shell="K"
+                                class="ta-shell-btn p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-sky-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">K (n=1)</div>
+                                <div class="text-xs font-bold text-white">2</div>
+                            </button>
+                            <button type="button" data-ta-shell="L"
+                                class="ta-shell-btn p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-sky-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">L (n=2)</div>
+                                <div class="text-xs font-bold text-white">8</div>
+                            </button>
+                            <button type="button" data-ta-shell="M"
+                                class="ta-shell-btn p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-sky-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">M (n=3)</div>
+                                <div class="text-xs font-bold text-white">18</div>
+                            </button>
+                            <button type="button" data-ta-shell="N"
+                                class="ta-shell-btn p-1.5 rounded-lg bg-indigo-950/60 border border-indigo-400/50 hover:border-indigo-300 transition-all cursor-pointer">
+                                <div class="text-[9px] text-indigo-300">N (4f¹⁴)</div>
+                                <div class="text-xs font-bold text-indigo-200">32</div>
+                            </button>
+                            <button type="button" data-ta-shell="O"
+                                class="ta-shell-btn p-1.5 rounded-lg bg-sky-950/60 border border-sky-400/50 hover:border-sky-300 transition-all cursor-pointer">
+                                <div class="text-[9px] text-sky-300">O (5d³)</div>
+                                <div class="text-xs font-bold text-sky-200">11</div>
+                            </button>
+                            <button type="button" data-ta-shell="P"
+                                class="ta-shell-btn p-1.5 rounded-lg bg-amber-950/60 border border-amber-400/50 hover:border-amber-300 transition-all cursor-pointer">
+                                <div class="text-[9px] text-amber-300">P (6s²)</div>
+                                <div class="text-xs font-bold text-amber-200">2</div>
+                            </button>
+                        </div>
+                        <div id="ta73ShellDetail" class="text-[11px] text-slate-300 font-sans pt-1 bg-slate-900/70 p-2.5 rounded-xl border border-slate-800/80">
+                            <strong class="text-sky-300 font-mono">Lớp O (n=5 • 11 e⁻ — 5s² 5p⁶ 5d³):</strong> Ba electron <span class="font-mono text-sky-300">5d³</span> kết hợp với hai electron <span class="font-mono text-amber-300">6s²</span> tạo nên trạng thái oxi hóa +5 đặc trưng (như trong <span class="font-mono text-indigo-300">Ta₂O₅</span>) nằm ngoài phân lớp <span class="font-mono text-indigo-300">4f¹⁴</span> đã bão hòa (nhấp hoặc di chuột vào K, L, M, N, O, P).
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3 (#properties) — LỊCH SỬ, TRẠNG THÁI OXI HÓA & BIỂU ĐỒ PHỔ / QUANG HỌC (200–800 nm) -->
+        <section id="properties" class="scroll-mt-20 space-y-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Lịch sử phát hiện 1802 (Ekeberg, Tantalus, Rose 1844, Marignac 1866) -->
+                <div class="lg:col-span-6 rounded-3xl glass-card border border-slate-800 hover:border-sky-400/40 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400">
+                                <i data-lucide="compass" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-bold text-white">Lịch Sử Phát Hiện (1802) &amp; Huyền Thoại Tantalus</h2>
+                                <p class="text-xs font-mono text-slate-400">Anders Gustaf Ekeberg • Heinrich Rose (1844) • Marignac (1866)</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3.5 text-sm text-slate-300 leading-relaxed">
+                            <p>
+                                Năm <strong class="text-sky-300">1802</strong>, nhà hóa học Thụy Điển <strong class="text-white">Anders Gustaf Ekeberg</strong> phát hiện nguyên tố mới trong khoáng vật tantalite và ytro-tantalite. Ông đặt tên <strong class="text-amber-300">Tantalum</strong> theo nhân vật <strong class="text-sky-300">Tantalus</strong> trong thần thoại Hy Lạp — gợi hình ảnh sự "thách thức" khi kim loại dường như không chịu hấp thụ axit ngay cả khi ngâm trong dung dịch axit mạnh.
+                            </p>
+                            <p>
+                                Trong nhiều thập kỷ sau đó, Tantalum thường bị nhầm lẫn với niobi (columbium) cho đến khi <strong class="text-indigo-300">Heinrich Rose</strong> (1844) và <strong class="text-sky-300">Jean Charles Galissard de Marignac</strong> (1866) xác nhận rõ ràng tính độc lập hóa học và phân tách thành công hai nguyên tố này.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 p-3.5 rounded-2xl bg-sky-950/35 border border-sky-400/25 text-xs text-sky-200 flex items-center gap-2.5">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-sky-300 flex-shrink-0"></i>
+                        <span><strong>Lớp màng thụ động Ta₂O₅:</strong> Sự "không chịu hấp thụ axit" mà Ekeberg quan sát chính là nhờ màng oxit Ta₂O₅ cực bền, bám chặt và trơ hóa học trên bề mặt.</span>
+                    </div>
+                </div>
+
+                <!-- Bảng thông số vật lý & hóa học chuẩn -->
+                <div class="lg:col-span-6 rounded-3xl glass-card border border-slate-800 hover:border-indigo-400/40 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-400">
+                                <i data-lucide="layers" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-bold text-white">Tính Chất Vật Lý &amp; Hóa Học</h2>
+                                <p class="text-xs font-mono text-slate-400">Kim loại chuyển tiếp Nhóm 5 · Chu kỳ 6 • Chịu nhiệt &amp; ăn mòn cao</p>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Số nguyên tử &amp; Khối lượng nguyên tử</span>
+                                <span class="font-mono font-bold text-sky-300">Z = 73 • ~180,948 u</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Cấu hình electron</span>
+                                <span class="font-mono font-bold text-indigo-300">[Xe] 4f¹⁴ 5d³ 6s² (2,8,18,32,11,2)</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Khối lượng riêng • Nóng chảy / Sôi</span>
+                                <span class="font-mono font-bold text-amber-300">~16,69 g/cm³ • ~3.017 / ~5.458 °C</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Đồng vị phổ biến</span>
+                                <span class="font-mono font-bold text-sky-300">¹⁸¹Ta (~99,988%)</span>
+                            </li>
+                            <li class="flex justify-between py-2">
+                                <span class="text-slate-400">Trạng thái oxi hóa &amp; điện môi</span>
+                                <span class="font-semibold text-slate-200 text-right">Phổ biến +5 (Ta₂O₅); màng oxit điện môi bền, dòng rò thấp, tụ rắn nhỏ gọn</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-5 pt-3 border-t border-slate-800 text-xs text-slate-400 flex items-center justify-between font-mono">
+                        <span>Nhóm 5 · Chu kỳ 6 • Cấu trúc lập phương tâm khối (BCC)</span>
+                        <span class="text-sky-300">Dải phổ khảo sát: 200 – 800 nm</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab chuyển đổi trạng thái/tính chất + Biểu đồ đáp ứng phổ / quang học Ta₂O₅ (200–800 nm) -->
+            <div class="rounded-3xl glass-card border border-sky-500/30 p-6 sm:p-8 shadow-ta73-cap space-y-8">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-wider text-sky-400">Trạng thái oxi hóa, điện môi Ta₂O₅ &amp; đáp ứng phổ (200–800 nm)</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            Ta⁰ · 4f¹⁴ 5d³ 6s², Ta⁵⁺ · Ta₂O₅ Điện Môi &amp; Hợp Kim Chịu Nhiệt / Y Sinh
+                        </h3>
+                    </div>
+
+                    <div class="inline-flex flex-wrap rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start gap-1">
+                        <button type="button" id="btnTaTabMetal"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-sky-400 text-slate-950 transition-all cursor-pointer">
+                            Ta⁰ · 4f¹⁴ 5d³ 6s²
+                        </button>
+                        <button type="button" id="btnTaTabOxide"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-indigo-300 hover:text-white transition-all cursor-pointer">
+                            Ta⁵⁺ · Ta₂O₅ Điện môi
+                        </button>
+                        <button type="button" id="btnTaTabAlloy"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer">
+                            Hợp kim chịu nhiệt &amp; Y sinh
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Cột mô tả trạng thái & tính chất -->
+                    <div class="lg:col-span-5 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span id="taStateSwatch" class="w-6 h-6 rounded-full bg-sky-400 shadow-[0_0_16px_rgba(56,189,248,0.85)] flex-shrink-0 transition-all"></span>
+                            <span id="taStateBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/40 text-sky-200 font-mono text-xs font-bold">
+                                Ta⁰ [Xe] 4f¹⁴ 5d³ 6s² • Nóng chảy ~3.017 °C • ~16,69 g/cm³
+                            </span>
+                        </div>
+
+                        <h4 id="taStateTitle" class="text-xl font-bold text-white">
+                            Kim Loại Tantalum (Ta⁰) — Siêu Chịu Nhiệt &amp; Dẻo Dai Cơ Học
+                        </h4>
+
+                        <p id="taStateDesc" class="text-sm text-slate-300 leading-relaxed">
+                            Ở trạng thái nguyên tố <strong class="text-sky-300">Ta⁰ ([Xe] 4f¹⁴ 5d³ 6s²)</strong>, Tantalum có khối lượng riêng cao <strong class="font-mono text-sky-300">~16,69 g/cm³</strong>, nhiệt độ nóng chảy <strong class="font-mono text-amber-300">~3.017 °C</strong> và độ dẻo tốt cho gia công tạo hình, cán tấm và kéo sợi.
+                        </p>
+
+                        <div class="p-4 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-1.5 text-xs font-mono">
+                            <div class="text-slate-400">Đặc điểm hóa lý nổi bật:</div>
+                            <div id="taStateHighlight" class="text-sky-300 font-bold text-sm">Chịu nhiệt ~3.017 °C • Bền môi trường ăn mòn khắc nghiệt</div>
+                            <div id="taStateNote" class="text-slate-400 font-sans pt-1">
+                                Bề mặt kim loại nhanh chóng hình thành lớp màng oxit thụ động bảo vệ khi tiếp xúc oxi hoặc quá trình anot hóa.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Biểu đồ đáp ứng phổ / quang học & bờ vùng cấm Ta₂O₅ (200–800 nm) -->
+                    <div class="lg:col-span-7 rounded-2xl bg-slate-950 border border-slate-800 p-4 sm:p-5 space-y-3">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="text-xs font-mono font-bold text-white">BIỂU ĐỒ ĐÁP ỨNG QUANG HỌC &amp; BỜ VÙNG CẤM Ta₂O₅ (200 – 800 nm)</div>
+                                <div id="taSpecHoverReadout" class="text-[11px] font-mono text-sky-300 mt-0.5">
+                                    Di chuột (hover) qua biểu đồ để xem bước sóng (nm), vùng phổ &amp; giải thích quang/điện môi
+                                </div>
+                            </div>
+                            <span id="taSpecModeTag" class="px-2.5 py-1 rounded-lg bg-sky-500/15 border border-sky-400/35 text-sky-200 font-mono text-[11px] self-start sm:self-auto">
+                                Phản xạ kim loại Ta⁰ (200–800 nm)
+                            </span>
+                        </div>
+                        <canvas id="taSpectrumCanvas" class="w-full h-56 sm:h-64 block cursor-crosshair"></canvas>
+                        <div class="flex flex-wrap justify-between text-[11px] font-mono text-slate-400 pt-1">
+                            <span id="taCurveLegend" class="text-sky-300 font-bold">● Đường liền: Hệ số phản xạ quang học tương đối của Ta⁰</span>
+                            <span class="text-amber-300">● Di chuột (hover) để xem nm, vùng phổ &amp; giải thích</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4 (#lab) — PHÒNG THÍ NGHIỆM TƯƠNG TÁC HAI CHẾ ĐỘ -->
+        <section id="lab" class="scroll-mt-20">
+            <div class="rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-sky-950/35 glass-card border border-sky-500/35 p-6 sm:p-10 shadow-ta73-cap">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div class="max-w-3xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-950/90 border border-sky-400/40 text-sky-300 text-xs font-mono mb-2.5">
+                            <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i> PHÒNG THÍ NGHIỆM TƯƠNG TÁC TANTALUM (Ta - 73)
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-white">
+                            Tụ Điện Tantalum (Ta / Ta₂O₅) &amp; Điện Áp Đánh Thủnh | Độ Bền Nhiệt (25–3.050 °C) &amp; Trơ Hóa Học
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base mt-1.5">
+                            Chuyển đổi giữa <strong class="text-sky-300">Chế độ A: Tụ điện Tantalum (Ta / Ta₂O₅) &amp; Điện áp đánh thủnh</strong> (điều chỉnh điện áp anot hóa / tạo màng <span class="font-mono text-white">V_f</span> và điện áp làm việc / điện dung <span class="font-mono text-white">C</span> để tính độ dày màng oxit Ta₂O₅ ước tính, điện tích <span class="font-mono text-sky-300">Q = C·V</span>, năng lượng tích trữ <span class="font-mono text-amber-300">E = ½CV²</span> và biên độ an toàn đánh thủng) và <strong class="text-amber-300">Chế độ B: Độ bền nhiệt (25 °C – 3.050 °C) &amp; Trơ hóa học</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Bộ chuyển đổi 2 chế độ phòng thí nghiệm -->
+                    <div class="inline-flex rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start">
+                        <button type="button" id="btnTaLabA"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-sky-400 text-slate-950 shadow-ta73-cap transition-all cursor-pointer">
+                            Chế độ A: Tụ điện Ta₂O₅
+                        </button>
+                        <button type="button" id="btnTaLabB"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer">
+                            Chế độ B: Nhiệt &amp; Trơ hóa học
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-6 items-stretch">
+                    <!-- Cột điều khiển & thông số -->
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-5">
+
+                        <!-- Bảng điều khiển Chế độ A: Tụ điện Tantalum (Ta / Ta₂O₅) & Điện áp đánh thủnh -->
+                        <div id="taCapPanel" class="bg-slate-950/90 p-5 rounded-2xl border border-sky-500/30 space-y-4">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="taFormVoltSlider" class="text-sm font-semibold text-white">Điện áp anot hóa / tạo màng V_f (10 – 160 V):</label>
+                                    <span id="taFormVoltValue" class="text-xl font-mono font-extrabold text-sky-300">80 V</span>
+                                </div>
+                                <input type="range" id="taFormVoltSlider" min="10" max="160" step="2" value="80"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-sky-400 via-indigo-400 to-amber-400 accent-white">
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="taWorkVoltSlider" class="text-sm font-semibold text-white">Điện áp làm việc V_w (1 – 120 V):</label>
+                                    <span id="taWorkVoltValue" class="text-xl font-mono font-extrabold text-amber-300">25 V</span>
+                                </div>
+                                <input type="range" id="taWorkVoltSlider" min="1" max="120" step="1" value="25"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-indigo-400 via-sky-400 to-amber-400 accent-white">
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="taCapValSlider" class="text-sm font-semibold text-white">Điện dung C (10 – 470 µF):</label>
+                                    <span id="taCapValValue" class="text-xl font-mono font-extrabold text-indigo-300">100 µF</span>
+                                </div>
+                                <input type="range" id="taCapValSlider" min="10" max="470" step="5" value="100"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-sky-400 via-indigo-400 to-cyan-300 accent-white">
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-sky-950/30 border border-sky-400/25 text-xs text-slate-300 space-y-1.5 font-mono">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Độ dày màng Ta₂O₅ ước tính:</span>
+                                    <span id="taOxThickReadout" class="text-sky-300 font-bold">~144 nm (~1,8 nm/V)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Điện tích Q = C·V &amp; Năng lượng E = ½CV²:</span>
+                                    <span id="taChargeEnergyReadout" class="text-indigo-300 font-bold">2,50 mC • 31,25 mJ</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Biên độ đánh thủng / Dòng rò:</span>
+                                    <span id="taBreakdownMarginReadout" class="text-emerald-300 font-bold">An toàn (V_w/V_f = 31%) • Rò rất thấp</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bảng điều khiển Chế độ B: Độ bền nhiệt (25 °C – 3.050 °C) & Trơ hóa học -->
+                        <div id="taThermalPanel" class="hidden bg-slate-950/90 p-5 rounded-2xl border border-amber-500/35 space-y-5">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <label for="taTempSlider" class="text-sm font-semibold text-white">Nhiệt độ thử nghiệm (25 – 3.050 °C):</label>
+                                    <span id="taTempValue" class="text-xl font-mono font-extrabold text-amber-300">950 °C</span>
+                                </div>
+                                <input type="range" id="taTempSlider" min="25" max="3050" step="5" value="950"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-sky-400 via-amber-400 to-rose-500 accent-white">
+                            </div>
+
+                            <div>
+                                <label for="taEnvSelect" class="block text-sm font-semibold text-white mb-2">Môi trường ăn mòn / tiếp xúc:</label>
+                                <select id="taEnvSelect"
+                                    class="w-full p-2.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 text-xs sm:text-sm font-mono focus:outline-none focus:border-amber-400">
+                                    <option value="acid">HCl / HNO₃ đậm đặc (Môi trường axit mạnh)</option>
+                                    <option value="thermal">Hơi nước / Không khí nhiệt cao (Chân không / Bảo vệ)</option>
+                                    <option value="bio">Môi trường sinh học / Dịch cơ thể (Tương thích sinh học)</option>
+                                </select>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 text-xs space-y-2 font-mono">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Ngưỡng nóng chảy Ta (~3.017 °C):</span>
+                                    <span id="taMeltStatusReadout" class="text-sky-300 font-bold">Rắn (còn 2.067 °C tới ~3.017 °C)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Màng thụ động Ta₂O₅ &amp; Trơ hóa học:</span>
+                                    <span id="taCorrosionStatusReadout" class="text-amber-300 font-bold">Trơ tốt trước axit mạnh</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Ghi chú khoa học của chế độ hiện tại -->
+                        <div id="ta73LabNoteCard" class="p-4 rounded-2xl bg-slate-950/80 border border-slate-800 text-xs text-slate-300 leading-relaxed">
+                            <strong class="text-sky-300">Tụ điện Tantalum (Ta / Ta₂O₅):</strong> Điện áp anot hóa V_f quyết định độ dày lớp oxit điện môi Ta₂O₅; vận hành điện áp làm việc V_w thấp hơn ngưỡng đánh thủng giúp duy trì độ tin cậy cao và dòng rò thấp.
+                        </div>
+                    </div>
+
+                    <!-- Cột Canvas mô phỏng thí nghiệm -->
+                    <div class="lg:col-span-7 flex flex-col">
+                        <div class="relative flex-1 rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden min-h-[380px] sm:min-h-[430px]" id="ta73-lab-canvas-wrapper">
+                            <canvas id="ta73LabCanvas" class="w-full h-full block"></canvas>
+                            <div class="absolute bottom-3 left-3 right-3 flex flex-wrap justify-between items-center gap-2 pointer-events-none bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 text-[11px] font-mono">
+                                <span id="ta73LabLeftTag" class="text-sky-300">CHẾ ĐỘ A: TỤ ĐIỆN Ta / Ta₂O₅ &amp; ĐIỆN ÁP ĐÁNH THỦNG</span>
+                                <span id="ta73LabRightTag" class="text-indigo-300">ĐỘ DÀY OXIT, Q = C·V, E = ½CV² &amp; DẠNG SÓNG</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5 (#applications) — 4 THẺ ỨNG DỤNG TIÊU BIỂU -->
+        <section id="applications" class="scroll-mt-20 space-y-8">
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                    <span class="w-2 h-8 rounded-full bg-gradient-to-b from-sky-400 to-amber-400 shadow-ta73-cap"></span>
+                    4 Ứng Dụng Tiêu Biểu Của Tantalum (Ta - 73)
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-1">
+                    Từ tụ điện rắn nhỏ gọn cho mạch điện tử đến thiết bị hóa chất chống ăn mòn, siêu hợp kim chịu nhiệt và cấy ghép y sinh tương thích cao.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="group rounded-2xl glass-card border border-slate-800 hover:border-sky-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-5">
+                        <i data-lucide="cpu" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">1. Tụ Điện Rắn &amp; Điện Tử Di Động / Hàng Không</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Màng <strong class="text-sky-300">Ta₂O₅</strong> mỏng, đều và ổn định tạo ra <strong class="text-white">tụ điện điện dung lớn</strong> trên thể tích nhỏ, dòng rò thấp, dùng trong điện thoại thông minh, máy chủ, thiết bị y tế và hàng không.
+                    </p>
+                </div>
+
+                <div class="group rounded-2xl glass-card border border-slate-800 hover:border-indigo-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-400 mb-5">
+                        <i data-lucide="flask-round" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">2. Thiết Bị Hóa Chất Chống Ăn Mòn &amp; Trao Đổi Nhiệt</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Nhờ lớp màng thụ động <strong class="text-indigo-300">Ta₂O₅</strong> bền vững trước nhiều axit mạnh, Tantalum dùng bọc ống dẫn, bộ gia nhiệt, bộ ngưng tụ và bình phản ứng hóa chất khắc nghiệt.
+                    </p>
+                </div>
+
+                <div class="group rounded-2xl glass-card border border-slate-800 hover:border-amber-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 mb-5">
+                        <i data-lucide="flame" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">3. Siêu Hợp Kim Chịu Nhiệt &amp; Hàng Không Vũ Trụ</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Với nhiệt độ nóng chảy <strong class="text-amber-300">~3.017 °C</strong>, Tantalum được phối hợp trong siêu hợp kim niken và hợp kim chịu nhiệt cho cánh tuabin, buồng đốt và chi tiết nhiệt độ cao.
+                    </p>
+                </div>
+
+                <div class="group rounded-2xl glass-card border border-slate-800 hover:border-sky-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-5">
+                        <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">4. Cấy Ghép Y Sinh &amp; Chỉnh Hình Tương Thích Sinh Học</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Tính trơ hóa học cao và độ tương thích sinh học tốt giúp Tantalum và cấu trúc xốp Tantalum được ứng dụng trong khớp nhân tạo, tấm vá sọ và vật liệu cấy ghép chỉnh hình.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6 (#quiz) — BÀI TRẮC NGHIỆM 3 CÂU HỎI VỀ TANTALUM -->
+        <section id="quiz" class="scroll-mt-20">
+            <div class="rounded-3xl glass-card border border-slate-800 p-6 sm:p-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-sky-400 uppercase tracking-wider">Trắc nghiệm tương tác</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            Bài Trắc Nghiệm 3 Câu Hỏi Về Nguyên Tố Tantalum (Ta - 73)
+                        </h3>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="px-4 py-2 rounded-xl bg-slate-950 border border-slate-800 font-mono text-sm">
+                            Điểm: <span id="ta73QuizScore" class="text-sky-400 font-bold">0 / 3</span>
+                        </div>
+                        <button type="button" id="resetTa73QuizBtn"
+                            class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-mono text-slate-200 transition-colors cursor-pointer">
+                            Làm lại
+                        </button>
+                    </div>
+                </div>
+
+                <div id="ta73QuizContainer" class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-6">
+                    <!-- Câu hỏi được render bởi JavaScript -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER KHOA HỌC NGẮN GỌN BẰNG TIẾNG VIỆT -->
+    <footer class="relative z-10 border-t border-slate-800/90 bg-slate-950 mt-16 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 font-mono">
+            <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-sky-400 to-amber-300 animate-pulse"></span>
+                <span>Ta-73 · TANTALUM (¹⁸¹Ta ~99,988%) • TỤ ĐIỆN Ta₂O₅ • CHỊU NHIỆT ~3.017 °C</span>
+            </div>
+            <div class="text-slate-500 text-center sm:text-right">
+                Z = 73 • ~180,948 u • [Xe] 4f¹⁴ 5d³ 6s² • ~16,69 g/cm³ • Nóng chảy ~3.017 °C / Sôi ~5.458 °C
+            </div>
+        </div>
+    </footer>
+
+    <!-- MÃ JAVASCRIPT TƯƠNG TÁC -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.lucide && typeof window.lucide.createIcons === 'function') {
+                window.lucide.createIcons();
+            }
+
+            // =========================================================================
+            // 1. THẺ TUẦN HOÀN TƯƠNG TÁC Ta - 73
+            // Chế độ A: "Tụ điện Ta₂O₅ & Vi điện tử"
+            // Chế độ B: "Chịu nhiệt 3.017 °C & Trơ hóa học"
+            // =========================================================================
+            const ta73PeriodicCard = document.getElementById('ta73PeriodicCard');
+            const toggleTa73CardBtn = document.getElementById('toggleTa73CardBtn');
+            const toggleTa73CardLabel = document.getElementById('toggleTa73CardLabel');
+            const cardZ73 = document.getElementById('cardZ73');
+            const cardModeBadge73 = document.getElementById('cardModeBadge73');
+            const cardSymbolTa73 = document.getElementById('cardSymbolTa73');
+            const cardSub73 = document.getElementById('cardSub73');
+            const cardMeta73 = document.getElementById('cardMeta73');
+            let isTaCapCard = true;
+
+            function applyTa73CardMode() {
+                if (isTaCapCard) {
+                    ta73PeriodicCard.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card border-2 border-sky-400/65 shadow-ta73-cap transition-all duration-500 hover:scale-[1.02]';
+                    cardZ73.className = 'font-mono text-4xl font-extrabold text-sky-300 transition-colors';
+                    cardModeBadge73.className = 'inline-block px-2.5 py-0.5 rounded-full bg-sky-500/20 text-sky-200 font-mono text-[11px] border border-sky-400/40 transition-all';
+                    cardModeBadge73.textContent = 'Chế độ A: Tụ điện Ta₂O₅ & Vi điện tử';
+                    cardSymbolTa73.className = 'text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-sky-200 to-indigo-300 drop-shadow-[0_0_20px_rgba(56,189,248,0.65)] transition-all duration-500';
+                    cardSub73.className = 'text-xs font-mono text-sky-300 mt-1.5';
+                    cardSub73.textContent = 'Màng oxit điện môi Ta₂O₅ bền • Dòng rò thấp • Tụ rắn siêu nhỏ gọn';
+                    cardMeta73.className = 'text-sky-300 font-bold text-sm';
+                    cardMeta73.textContent = 'Ta₂O₅ • ¹⁸¹Ta ~99,988%';
+                    toggleTa73CardLabel.textContent = 'Đổi sang Chế độ B';
+                } else {
+                    ta73PeriodicCard.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card border-2 border-amber-400/65 shadow-ta73-thermal transition-all duration-500 hover:scale-[1.02]';
+                    cardZ73.className = 'font-mono text-4xl font-extrabold text-amber-300 transition-colors';
+                    cardModeBadge73.className = 'inline-block px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-200 font-mono text-[11px] border border-amber-400/40 transition-all';
+                    cardModeBadge73.textContent = 'Chế độ B: Chịu nhiệt 3.017 °C & Trơ hóa học';
+                    cardSymbolTa73.className = 'text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-amber-200 to-sky-300 drop-shadow-[0_0_20px_rgba(245,158,11,0.65)] transition-all duration-500';
+                    cardSub73.className = 'text-xs font-mono text-amber-300 mt-1.5';
+                    cardSub73.textContent = 'Nóng chảy ~3.017 °C • Bền axit mạnh • Siêu hợp kim & hóa chất';
+                    cardMeta73.className = 'text-amber-300 font-bold text-sm';
+                    cardMeta73.textContent = '~3.017 °C • ~16,69 g/cm³';
+                    toggleTa73CardLabel.textContent = 'Đổi sang Chế độ A';
+                }
+            }
+
+            function toggleTa73CardMode() {
+                isTaCapCard = !isTaCapCard;
+                applyTa73CardMode();
+            }
+
+            toggleTa73CardBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                toggleTa73CardMode();
+            });
+
+            ta73PeriodicCard.addEventListener('click', toggleTa73CardMode);
+            ta73PeriodicCard.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleTa73CardMode();
+                }
+            });
+
+
+            // =========================================================================
+            // 2. MÔ HÌNH NGUYÊN TỬ ¹⁸¹Ta (73p + 108n, 6 LỚP VỎ K:2, L:8, M:18, N:32, O:11, P:2)
+            // =========================================================================
+            const atomCanvas = document.getElementById('ta73AtomCanvas');
+            const aCtx = atomCanvas.getContext('2d');
+            const atomWrapper = document.getElementById('ta73-atom-wrapper');
+
+            const ta73BurstBtn = document.getElementById('ta73BurstBtn');
+            const ta73PlayPauseBtn = document.getElementById('ta73PlayPauseBtn');
+            const ta73PlayPauseIcon = document.getElementById('ta73PlayPauseIcon');
+            const ta73PlayPauseText = document.getElementById('ta73PlayPauseText');
+            const ta73SpeedSlider = document.getElementById('ta73SpeedSlider');
+            const ta73SpeedValue = document.getElementById('ta73SpeedValue');
+            const toggleTa73OrbitsBtn = document.getElementById('toggleTa73OrbitsBtn');
+            const toggleTa73OrbitsKnob = document.getElementById('toggleTa73OrbitsKnob');
+            const toggleTa73ValenceBtn = document.getElementById('toggleTa73ValenceBtn');
+            const toggleTa73ValenceKnob = document.getElementById('toggleTa73ValenceKnob');
+            const toggleTa733DBtn = document.getElementById('toggleTa733DBtn');
+            const ta73ValenceHud = document.getElementById('ta73ValenceHud');
+            const ta73ShellDetail = document.getElementById('ta73ShellDetail');
+
+            let ta73AtomPlaying = true;
+            let ta73Speed = 1.0;
+            let showTa73Orbits = true;
+            let showTa73Valence = true;
+            let ta73Is3D = true;
+            let lastTa73AtomTs = 0;
+            let ta73SimTime = 0;
+            let highlightedTaShell = 'O';
+
+            // Phân bố electron Tantalum (Z = 73): K:2, L:8, M:18, N:32 (4f14 đầy), O:11 (5d3 hóa trị), P:2 (6s2 hóa trị) = 73
+            const ta73Shells = [
+                { name: 'K', count: 2,  radiusRatio: 0.16, speed: 2.50, tiltY: 0.44, angle: 0.22 },
+                { name: 'L', count: 8,  radiusRatio: 0.30, speed: 2.00, tiltY: 0.44, angle: -0.30 },
+                { name: 'M', count: 18, radiusRatio: 0.45, speed: 1.60, tiltY: 0.44, angle: 0.42 },
+                { name: 'N', count: 32, radiusRatio: 0.61, speed: 1.25, tiltY: 0.44, angle: -0.20 },
+                { name: 'O', count: 11, radiusRatio: 0.77, speed: 0.98, tiltY: 0.44, angle: 0.34 },
+                { name: 'P', count: 2,  radiusRatio: 0.91, speed: 0.78, tiltY: 0.44, angle: -0.14 }
+            ];
+
+            const taShellInfoMap = {
+                K: '<strong class="text-sky-300 font-mono">Lớp K (n=1 • 2 e⁻ — 1s²):</strong> Lớp vỏ sát hạt nhân ¹⁸¹Ta (+73 proton) bão hòa đủ 2 electron.',
+                L: '<strong class="text-sky-300 font-mono">Lớp L (n=2 • 8 e⁻ — 2s² 2p⁶):</strong> Lớp vỏ bên trong bão hòa bền vững.',
+                M: '<strong class="text-sky-300 font-mono">Lớp M (n=3 • 18 e⁻ — 3s² 3p⁶ 3d¹⁰):</strong> Lớp vỏ đầy đủ 18 electron.',
+                N: '<strong class="text-indigo-300 font-mono">Lớp N (n=4 • 32 e⁻ — Phân lớp 4f¹⁴ bão hòa):</strong> Phân lớp 4f đã lấp đầy 14 electron; khả năng chắn hạt nhân kém hiệu quả góp phần tạo khối lượng riêng lớn (~16,69 g/cm³).',
+                O: '<strong class="text-sky-300 font-mono">Lớp O (n=5 • 11 e⁻ — 5s² 5p⁶ 5d³):</strong> Ba electron <span class="font-mono text-sky-300">5d³</span> kết hợp với hai electron <span class="font-mono text-amber-300">6s²</span> tạo nên trạng thái oxi hóa +5 đặc trưng (như trong <span class="font-mono text-indigo-300">Ta₂O₅</span>) nằm ngoài phân lớp <span class="font-mono text-indigo-300">4f¹⁴</span> đã bão hòa.',
+                P: '<strong class="text-amber-300 font-mono">Lớp P (n=6 • 2 e⁻ — 6s² hóa trị):</strong> Hai electron lớp ngoài cùng kết hợp với ba electron 5d³ tạo đặc trưng hóa học Nhóm 5 của Tantalum.'
+            };
+
+            document.querySelectorAll('.ta-shell-btn').forEach(btn => {
+                const key = btn.getAttribute('data-ta-shell');
+                const selectShell = () => {
+                    highlightedTaShell = key;
+                    if (taShellInfoMap[key]) {
+                        ta73ShellDetail.innerHTML = taShellInfoMap[key];
+                    }
+                };
+                btn.addEventListener('click', selectShell);
+                btn.addEventListener('mouseenter', selectShell);
+            });
+
+            // Hạt nhân Ta-181: 73 proton + 108 neutron = 181 nucleon
+            const ta73Nucleons = [];
+            const totalTa73Nucleons = 181;
+            for (let i = 0; i < totalTa73Nucleons; i++) {
+                const phi = Math.acos(1 - 2 * (i + 0.5) / totalTa73Nucleons);
+                const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+                const rLayer = Math.cbrt((i + 1) / totalTa73Nucleons);
+                ta73Nucleons.push({
+                    x: Math.sin(phi) * Math.cos(theta) * rLayer,
+                    y: Math.sin(phi) * Math.sin(theta) * rLayer,
+                    z: Math.cos(phi) * rLayer,
+                    isProton: i < 73,
+                    phase: i * 0.65
+                });
+            }
+            for (let i = ta73Nucleons.length - 1; i > 0; i--) {
+                const j = (i * 73 + 23) % (i + 1);
+                const tmp = ta73Nucleons[i].isProton;
+                ta73Nucleons[i].isProton = ta73Nucleons[j].isProton;
+                ta73Nucleons[j].isProton = tmp;
+            }
+
+            const ta73Pulses = [];
+
+            function spawnDielectricPhotonBurst(count = 16) {
+                const dpr = window.devicePixelRatio || 1;
+                const width = atomCanvas.width / dpr;
+                const height = atomCanvas.height / dpr;
+                const cx = width / 2;
+                const cy = height / 2;
+                const maxR = Math.min(width, height) * 0.45;
+                for (let k = 0; k < count; k++) {
+                    const ang = (k / count) * Math.PI * 2 + Math.random() * 0.25;
+                    ta73Pulses.push({
+                        x: cx + Math.cos(ang) * maxR * 0.85,
+                        y: cy + Math.sin(ang) * maxR * 0.85 * (ta73Is3D ? 0.44 : 1),
+                        vx: Math.cos(ang) * 165,
+                        vy: Math.sin(ang) * 165,
+                        angle: ang,
+                        life: 1.0,
+                        phase: k * 0.4,
+                        isAmber: k % 2 === 0
+                    });
+                }
+            }
+
+            ta73BurstBtn.addEventListener('click', () => spawnDielectricPhotonBurst(18));
+
+            function resizeTa73AtomCanvas() {
+                const rect = atomWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                atomCanvas.width = rect.width * dpr;
+                atomCanvas.height = rect.height * dpr;
+                aCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeTa73AtomCanvas);
+            resizeTa73AtomCanvas();
+
+            ta73PlayPauseBtn.addEventListener('click', () => {
+                ta73AtomPlaying = !ta73AtomPlaying;
+                ta73PlayPauseIcon.setAttribute('data-lucide', ta73AtomPlaying ? 'pause' : 'play');
+                ta73PlayPauseText.textContent = ta73AtomPlaying ? 'Tạm dừng' : 'Tiếp tục';
+                if (window.lucide) window.lucide.createIcons();
+            });
+
+            ta73SpeedSlider.addEventListener('input', (e) => {
+                ta73Speed = parseFloat(e.target.value);
+                ta73SpeedValue.textContent = ta73Speed.toFixed(1) + 'x';
+            });
+
+            toggleTa73OrbitsBtn.addEventListener('click', () => {
+                showTa73Orbits = !showTa73Orbits;
+                toggleTa73OrbitsBtn.setAttribute('aria-pressed', showTa73Orbits);
+                toggleTa73OrbitsBtn.classList.toggle('bg-sky-400', showTa73Orbits);
+                toggleTa73OrbitsBtn.classList.toggle('bg-slate-700', !showTa73Orbits);
+                toggleTa73OrbitsKnob.classList.toggle('translate-x-5', showTa73Orbits);
+                toggleTa73OrbitsKnob.classList.toggle('translate-x-0', !showTa73Orbits);
+            });
+
+            toggleTa73ValenceBtn.addEventListener('click', () => {
+                showTa73Valence = !showTa73Valence;
+                toggleTa73ValenceBtn.setAttribute('aria-pressed', showTa73Valence);
+                toggleTa73ValenceBtn.classList.toggle('bg-amber-400', showTa73Valence);
+                toggleTa73ValenceBtn.classList.toggle('bg-slate-700', !showTa73Valence);
+                toggleTa73ValenceKnob.classList.toggle('translate-x-5', showTa73Valence);
+                toggleTa73ValenceKnob.classList.toggle('translate-x-0', !showTa73Valence);
+                ta73ValenceHud.textContent = showTa73Valence
+                    ? 'HÓA TRỊ 5d³ & 6s² (NGOÀI 4f¹⁴) • XUNG ĐIỆN MÔI & PHOTON: ĐANG BẬT'
+                    : 'HÓA TRỊ 5d³ & 6s² (NGOÀI 4f¹⁴) • XUNG ĐIỆN MÔI & PHOTON: ĐÃ TẮT';
+                ta73ValenceHud.className = showTa73Valence ? 'text-amber-300' : 'text-slate-500';
+            });
+
+            toggleTa733DBtn.addEventListener('click', () => {
+                ta73Is3D = !ta73Is3D;
+                toggleTa733DBtn.textContent = ta73Is3D ? 'Góc nhìn: 3D' : 'Góc nhìn: 2D';
+            });
+
+            function renderTa73Atom(timestamp) {
+                if (!lastTa73AtomTs) lastTa73AtomTs = timestamp;
+                const dt = Math.min(0.05, (timestamp - lastTa73AtomTs) / 1000);
+                lastTa73AtomTs = timestamp;
+                if (ta73AtomPlaying) {
+                    ta73SimTime += dt * ta73Speed;
+                }
+
+                const dpr = window.devicePixelRatio || 1;
+                const width = atomCanvas.width / dpr;
+                const height = atomCanvas.height / dpr;
+                const cx = width / 2;
+                const cy = height / 2;
+                const maxR = Math.min(width, height) * 0.45;
+
+                aCtx.clearRect(0, 0, width, height);
+
+                // Hiệu ứng xung điện môi & photon quanh hóa trị 5d³ & 6s² ngoài phân lớp 4f¹⁴ bão hòa
+                if (showTa73Valence) {
+                    const pulse = 0.85 + 0.15 * Math.sin(timestamp * 0.0036);
+                    const aura = aCtx.createRadialGradient(cx, cy, 8, cx, cy, maxR * 0.96);
+                    aura.addColorStop(0, `rgba(56, 189, 248, ${0.18 * pulse})`);
+                    aura.addColorStop(0.58, `rgba(245, 158, 11, ${0.12 * pulse})`);
+                    aura.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                    aCtx.fillStyle = aura;
+                    aCtx.fillRect(0, 0, width, height);
+
+                    if (ta73AtomPlaying && Math.random() < 0.09 * Math.min(2, ta73Speed)) {
+                        const ang = Math.random() * Math.PI * 2;
+                        ta73Pulses.push({
+                            x: cx + Math.cos(ang) * maxR * 0.86,
+                            y: cy + Math.sin(ang) * maxR * 0.86 * (ta73Is3D ? 0.44 : 1),
+                            vx: Math.cos(ang) * 140,
+                            vy: Math.sin(ang) * 140,
+                            angle: ang,
+                            life: 1.0,
+                            phase: 0,
+                            isAmber: Math.random() > 0.45
+                        });
+                    }
+                }
+
+                for (let i = ta73Pulses.length - 1; i >= 0; i--) {
+                    const p = ta73Pulses[i];
+                    if (ta73AtomPlaying) {
+                        p.x += p.vx * dt;
+                        p.y += p.vy * dt;
+                        p.life -= dt * 0.95;
+                        p.phase += dt * 22;
+                    }
+                    if (p.life <= 0) {
+                        ta73Pulses.splice(i, 1);
+                        continue;
+                    }
+
+                    aCtx.save();
+                    aCtx.translate(p.x, p.y);
+                    aCtx.rotate(p.angle);
+                    aCtx.beginPath();
+                    for (let wx = -12; wx <= 12; wx += 2) {
+                        const wy = Math.sin(wx * 0.45 - p.phase) * 3.5;
+                        if (wx === -12) aCtx.moveTo(wx, wy);
+                        else aCtx.lineTo(wx, wy);
+                    }
+                    aCtx.strokeStyle = p.isAmber
+                        ? `rgba(245, 158, 11, ${p.life})`
+                        : `rgba(56, 189, 248, ${p.life})`;
+                    aCtx.lineWidth = 2;
+                    aCtx.shadowBlur = 10;
+                    aCtx.shadowColor = p.isAmber ? '#f59e0b' : '#38bdf8';
+                    aCtx.stroke();
+                    aCtx.restore();
+                }
+
+                const drawList = [];
+
+                ta73Shells.forEach((shell, sIdx) => {
+                    const r = maxR * shell.radiusRatio;
+                    const tiltY = ta73Is3D ? shell.tiltY : 1.0;
+                    const rot = ta73Is3D ? shell.angle : 0;
+                    const isSelectedShell = shell.name === highlightedTaShell;
+
+                    if (showTa73Orbits) {
+                        aCtx.save();
+                        aCtx.translate(cx, cy);
+                        aCtx.rotate(rot);
+                        aCtx.scale(1, tiltY);
+                        aCtx.beginPath();
+                        aCtx.arc(0, 0, r, 0, Math.PI * 2);
+                        if (isSelectedShell) {
+                            aCtx.strokeStyle = 'rgba(245, 158, 11, 0.72)';
+                            aCtx.lineWidth = 2.2;
+                        } else if (sIdx === 4 || sIdx === 5) {
+                            aCtx.strokeStyle = 'rgba(56, 189, 248, 0.42)';
+                            aCtx.lineWidth = 1.6;
+                        } else if (sIdx === 3) {
+                            aCtx.strokeStyle = 'rgba(129, 140, 248, 0.32)';
+                            aCtx.lineWidth = 1.3;
+                        } else {
+                            aCtx.strokeStyle = 'rgba(148, 163, 184, 0.16)';
+                            aCtx.lineWidth = 1;
+                        }
+                        aCtx.stroke();
+                        aCtx.restore();
+                    }
+
+                    const dir = sIdx % 2 === 0 ? 1 : -1;
+                    for (let e = 0; e < shell.count; e++) {
+                        const baseAngle = (e / shell.count) * Math.PI * 2;
+                        const theta = baseAngle + ta73SimTime * shell.speed * dir;
+
+                        const lx = Math.cos(theta) * r;
+                        const ly = Math.sin(theta) * r * tiltY;
+                        const rx = lx * Math.cos(rot) - ly * Math.sin(rot);
+                        const ry = lx * Math.sin(rot) + ly * Math.cos(rot);
+                        const zDepth = ta73Is3D ? Math.sin(theta) * r : 4;
+
+                        // 3 electron hóa trị 5d³ trên lớp O (sIdx === 4 && e < 3), 2 electron 6s² trên lớp P (sIdx === 5), và 14 electron 4f¹⁴ bão hòa trên lớp N (sIdx === 3 && e < 14)
+                        const is5d3 = sIdx === 4 && e < 3;
+                        const is6s2 = sIdx === 5;
+                        const is4f14 = sIdx === 3 && e < 14;
+
+                        drawList.push({
+                            type: 'electron',
+                            x: cx + rx,
+                            y: cy + ry,
+                            z: zDepth,
+                            is5d3,
+                            is6s2,
+                            is4f14,
+                            isSelectedShell
+                        });
+                    }
+                });
+
+                // Hạt nhân Ta-181 dao động nhiệt nhẹ tại tâm
+                const vibAmp = ta73AtomPlaying ? 1.1 : 0;
+                const nVibX = Math.sin(timestamp * 0.025) * vibAmp;
+                const nVibY = Math.cos(timestamp * 0.030) * vibAmp;
+                drawList.push({
+                    type: 'nucleus',
+                    x: cx + nVibX,
+                    y: cy + nVibY,
+                    z: 0,
+                    radius: Math.max(15, maxR * 0.095)
+                });
+
+                drawList.sort((a, b) => a.z - b.z);
+
+                drawList.forEach(item => {
+                    if (item.type === 'nucleus') {
+                        const nGlow = aCtx.createRadialGradient(item.x, item.y, 2, item.x, item.y, item.radius * 2.2);
+                        nGlow.addColorStop(0, 'rgba(56, 189, 248, 0.50)');
+                        nGlow.addColorStop(0.55, 'rgba(129, 140, 248, 0.22)');
+                        nGlow.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                        aCtx.fillStyle = nGlow;
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, item.radius * 2.2, 0, Math.PI * 2);
+                        aCtx.fill();
+
+                        const rotNuc = ta73SimTime * 0.5;
+                        const sortedNuc = ta73Nucleons.map(n => {
+                            const nx = n.x * Math.cos(rotNuc) - n.z * Math.sin(rotNuc);
+                            const nz = n.x * Math.sin(rotNuc) + n.z * Math.cos(rotNuc);
+                            return { ...n, rx: nx, rz: nz };
+                        }).sort((a, b) => a.rz - b.rz);
+
+                        sortedNuc.forEach(n => {
+                            const jx = Math.sin(timestamp * 0.02 + n.phase) * (vibAmp * 0.45);
+                            const jy = Math.cos(timestamp * 0.023 + n.phase) * (vibAmp * 0.45);
+                            const px = item.x + n.rx * item.radius + jx;
+                            const py = item.y + n.y * item.radius + jy;
+                            const pSize = Math.max(2.1, item.radius * 0.20);
+
+                            aCtx.beginPath();
+                            aCtx.arc(px, py, pSize, 0, Math.PI * 2);
+                            if (n.isProton) {
+                                aCtx.fillStyle = n.rz > 0 ? '#38bdf8' : '#0284c7';
+                            } else {
+                                aCtx.fillStyle = n.rz > 0 ? '#e2e8f0' : '#64748b';
+                            }
+                            aCtx.fill();
+                        });
+                    } else {
+                        const scale = ta73Is3D ? (1 + (item.z / maxR) * 0.20) : 1;
+                        const valenceActive = showTa73Valence && (item.is5d3 || item.is6s2);
+                        const highlight = valenceActive || (showTa73Valence && item.is4f14) || item.isSelectedShell;
+                        const eRad = Math.max(2.3, (valenceActive ? 4.8 : (highlight ? 3.8 : 2.9)) * scale);
+
+                        if (valenceActive) {
+                            aCtx.shadowBlur = 16;
+                            aCtx.shadowColor = item.is6s2 ? '#f59e0b' : '#38bdf8';
+                            aCtx.fillStyle = item.is6s2 ? '#fde68a' : '#bae6fd';
+                        } else if (highlight) {
+                            aCtx.shadowBlur = 10;
+                            aCtx.shadowColor = '#818cf8';
+                            aCtx.fillStyle = '#c7d2fe';
+                        } else {
+                            aCtx.shadowBlur = 5;
+                            aCtx.shadowColor = '#bae6fd';
+                            aCtx.fillStyle = '#e0f2fe';
+                        }
+
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, eRad, 0, Math.PI * 2);
+                        aCtx.fill();
+                        aCtx.shadowBlur = 0;
+                    }
+                });
+
+                requestAnimationFrame(renderTa73Atom);
+            }
+            requestAnimationFrame(renderTa73Atom);
+
+
+            // =========================================================================
+            // 3. TAB CHUYỂN ĐỔI TRẠNG THÁI / TÍNH CHẤT & BIỂU ĐỒ PHỔ / QUANG HỌC (200–800 nm)
+            // =========================================================================
+            const btnTaTabMetal = document.getElementById('btnTaTabMetal');
+            const btnTaTabOxide = document.getElementById('btnTaTabOxide');
+            const btnTaTabAlloy = document.getElementById('btnTaTabAlloy');
+
+            const taStateSwatch = document.getElementById('taStateSwatch');
+            const taStateBadge = document.getElementById('taStateBadge');
+            const taStateTitle = document.getElementById('taStateTitle');
+            const taStateDesc = document.getElementById('taStateDesc');
+            const taStateHighlight = document.getElementById('taStateHighlight');
+            const taStateNote = document.getElementById('taStateNote');
+            const taSpecHoverReadout = document.getElementById('taSpecHoverReadout');
+            const taSpecModeTag = document.getElementById('taSpecModeTag');
+            const taCurveLegend = document.getElementById('taCurveLegend');
+            const taSpecCanvas = document.getElementById('taSpectrumCanvas');
+            const sCtx = taSpecCanvas.getContext('2d');
+
+            let activeTaTab = 'metal'; // 'metal' | 'oxide' | 'alloy'
+            let taHoverWl = 270;
+
+            function syncTaTabs() {
+                btnTaTabMetal.className = activeTaTab === 'metal'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-sky-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-sky-300 hover:text-white transition-all cursor-pointer';
+
+                btnTaTabOxide.className = activeTaTab === 'oxide'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-indigo-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-indigo-300 hover:text-white transition-all cursor-pointer';
+
+                btnTaTabAlloy.className = activeTaTab === 'alloy'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-amber-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer';
+            }
+
+            btnTaTabMetal.addEventListener('click', () => {
+                activeTaTab = 'metal';
+                syncTaTabs();
+                taStateSwatch.className = 'w-6 h-6 rounded-full bg-sky-400 shadow-[0_0_16px_rgba(56,189,248,0.85)] flex-shrink-0 transition-all';
+                taStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/40 text-sky-200 font-mono text-xs font-bold';
+                taStateBadge.textContent = 'Ta⁰ [Xe] 4f¹⁴ 5d³ 6s² • Nóng chảy ~3.017 °C • ~16,69 g/cm³';
+                taStateTitle.textContent = 'Kim Loại Tantalum (Ta⁰) — Siêu Chịu Nhiệt & Dẻo Dai Cơ Học';
+                taStateDesc.innerHTML = 'Ở trạng thái nguyên tố <strong class="text-sky-300">Ta⁰ ([Xe] 4f¹⁴ 5d³ 6s²)</strong>, Tantalum có khối lượng riêng cao <strong class="font-mono text-sky-300">~16,69 g/cm³</strong>, nhiệt độ nóng chảy <strong class="font-mono text-amber-300">~3.017 °C</strong> và độ dẻo tốt cho gia công tạo hình, cán tấm và kéo sợi.';
+                taStateHighlight.textContent = 'Chịu nhiệt ~3.017 °C • Bền môi trường ăn mòn khắc nghiệt';
+                taStateNote.textContent = 'Bề mặt kim loại nhanh chóng hình thành lớp màng oxit thụ động bảo vệ khi tiếp xúc oxi hoặc quá trình anot hóa.';
+                taSpecModeTag.textContent = 'Phản xạ kim loại Ta⁰ (200–800 nm)';
+                taCurveLegend.textContent = '● Đường liền: Hệ số phản xạ quang học tương đối của Ta⁰';
+                taCurveLegend.className = 'text-sky-300 font-bold';
+                drawTaSpectrumChart();
+            });
+
+            btnTaTabOxide.addEventListener('click', () => {
+                activeTaTab = 'oxide';
+                syncTaTabs();
+                taStateSwatch.className = 'w-6 h-6 rounded-full bg-indigo-400 shadow-[0_0_16px_rgba(129,140,248,0.85)] flex-shrink-0 transition-all';
+                taStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-500/15 border border-indigo-400/40 text-indigo-200 font-mono text-xs font-bold';
+                taStateBadge.textContent = 'Ta⁵⁺ · Ta₂O₅ Điện môi • Hằng số điện môi cao • Bờ vùng cấm UV (~3,9–4,2 eV)';
+                taStateTitle.textContent = 'Ta⁵⁺ · Ta₂O₅ — Lớp Oxit Điện Môi Bền & Trong Suốt Vùng Khả Kiến';
+                taStateDesc.innerHTML = 'Tantalum pentoxit (<strong class="text-indigo-300">Ta₂O₅</strong>, trạng thái <strong class="font-mono text-sky-300">Ta⁵⁺</strong>) có vùng cấm năng lượng rộng (~3,9–4,2 eV) và độ bền điện môi cao, giúp hấp thụ mạnh ở vùng tử ngoại sâu nhưng truyền qua rõ rệt qua vùng khả kiến và cận hồng ngoại.';
+                taStateHighlight.textContent = 'Màng Ta₂O₅ cách điện tốt • Dòng rò thấp • Truyền quang khả kiến / NIR';
+                taStateNote.textContent = 'Khi bước sóng ngắn hơn (~280–310 nm), năng lượng photon vượt bờ vùng cấm và làm tăng hấp thụ quang học của màng Ta₂O₅.';
+                taSpecModeTag.textContent = 'Độ truyền qua & bờ vùng cấm Ta₂O₅';
+                taCurveLegend.textContent = '● Đường liền: Độ truyền qua quang học tương đối của màng Ta₂O₅';
+                taCurveLegend.className = 'text-indigo-300 font-bold';
+                drawTaSpectrumChart();
+            });
+
+            btnTaTabAlloy.addEventListener('click', () => {
+                activeTaTab = 'alloy';
+                syncTaTabs();
+                taStateSwatch.className = 'w-6 h-6 rounded-full bg-amber-400 shadow-[0_0_16px_rgba(245,158,11,0.85)] flex-shrink-0 transition-all';
+                taStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-200 font-mono text-xs font-bold';
+                taStateBadge.textContent = 'Hợp kim chịu nhiệt & Y sinh • Bền rão nhiệt cao • Tương thích sinh học';
+                taStateTitle.textContent = 'Hợp Kim Chịu Nhiệt & Cấy Ghép Y Sinh — Bền Vững Lâu Dài';
+                taStateDesc.innerHTML = 'Trong siêu hợp kim chịu nhiệt và vật liệu y sinh, Tantalum kết hợp khả năng chịu nhiệt độ cao (<strong class="font-mono text-amber-300">~3.017 °C</strong> nóng chảy) với lớp bề mặt trơ hóa học, hạn chế thôi nhiễm ion và giữ độ ổn định cấu trúc.';
+                taStateHighlight.textContent = 'Bền rão nhiệt độ cao • Trơ trong dịch cơ thể • Tương thích sinh học cao';
+                taStateNote.textContent = 'Đường cong tham chiếu biểu diễn cường độ bức xạ nhiệt chuẩn hóa ở nhiệt độ cao theo bước sóng.';
+                taSpecModeTag.textContent = 'Phát xạ nhiệt vùng cao (200–800 nm)';
+                taCurveLegend.textContent = '● Đường liền: Bức xạ nhiệt chuẩn hóa ở ~2.400 K (200–800 nm)';
+                taCurveLegend.className = 'text-amber-300 font-bold';
+                drawTaSpectrumChart();
+            });
+
+            function getTaRegionName(wl) {
+                if (wl < 380) return 'Tử ngoại (UV)';
+                if (wl <= 750) return 'Khả kiến';
+                return 'Hồng ngoại gần (NIR)';
+            }
+
+            function getTaSpectralCurve(wl) {
+                if (activeTaTab === 'metal') {
+                    return Math.min(1, 0.74 + 0.11 * Math.sin((wl - 200) * 0.0065));
+                } else if (activeTaTab === 'oxide') {
+                    // Bờ hấp thụ cơ bản của Ta2O5 quanh ~300 nm; truyền qua cao ở khả kiến và NIR
+                    const edge = 1 / (1 + Math.exp(-(wl - 300) / 16));
+                    return Math.min(1, 0.08 + 0.86 * edge);
+                } else {
+                    const tNorm = (wl - 200) / 600;
+                    return Math.min(1, 0.07 + 0.89 * Math.pow(tNorm, 2.1));
+                }
+            }
+
+            function drawTaSpectrumChart() {
+                const dpr = window.devicePixelRatio || 1;
+                const rect = taSpecCanvas.getBoundingClientRect();
+                const width = rect.width || taSpecCanvas.parentElement.clientWidth - 32;
+                const height = rect.height || 240;
+                taSpecCanvas.width = width * dpr;
+                taSpecCanvas.height = height * dpr;
+                sCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                sCtx.clearRect(0, 0, width, height);
+
+                const padL = 36;
+                const padR = 16;
+                const padT = 16;
+                const padB = 34;
+                const plotW = Math.max(40, width - padL - padR);
+                const plotH = Math.max(40, height - padT - padB);
+
+                const minWl = 200;
+                const maxWl = 800;
+                const spanWl = maxWl - minWl;
+
+                // Dải phổ 200–800 nm (UV -> Khả kiến 380–750 nm -> NIR)
+                const visGrad = sCtx.createLinearGradient(padL, 0, padL + plotW, 0);
+                visGrad.addColorStop(0.00, '#4f46e5');
+                visGrad.addColorStop(0.30, '#38bdf8');
+                visGrad.addColorStop(0.45, '#22d3ee');
+                visGrad.addColorStop(0.65, '#10b981');
+                visGrad.addColorStop(0.80, '#f59e0b');
+                visGrad.addColorStop(0.92, '#ef4444');
+                visGrad.addColorStop(1.00, '#7f1d1d');
+
+                sCtx.fillStyle = visGrad;
+                sCtx.globalAlpha = 0.65;
+                sCtx.fillRect(padL, padT + plotH + 4, plotW, 7);
+                sCtx.globalAlpha = 1;
+
+                sCtx.font = '10px "JetBrains Mono", monospace';
+                sCtx.textAlign = 'center';
+                [200, 300, 380, 500, 620, 750, 800].forEach(wl => {
+                    const x = padL + ((wl - minWl) / spanWl) * plotW;
+                    sCtx.fillStyle = '#94a3b8';
+                    sCtx.fillText(`${wl}`, x, padT + plotH + 23);
+
+                    sCtx.beginPath();
+                    sCtx.moveTo(x, padT);
+                    sCtx.lineTo(x, padT + plotH);
+                    sCtx.strokeStyle = 'rgba(71, 85, 105, 0.22)';
+                    sCtx.stroke();
+                });
+
+                let strokeCol = '#38bdf8';
+                let fillCol = 'rgba(56, 189, 248, 0.18)';
+                if (activeTaTab === 'oxide') {
+                    strokeCol = '#818cf8';
+                    fillCol = 'rgba(129, 140, 248, 0.18)';
+                } else if (activeTaTab === 'alloy') {
+                    strokeCol = '#f59e0b';
+                    fillCol = 'rgba(245, 158, 11, 0.18)';
+                }
+
+                sCtx.beginPath();
+                sCtx.moveTo(padL, padT + plotH);
+                for (let px = 0; px <= plotW; px++) {
+                    const wl = minWl + (px / plotW) * spanWl;
+                    const y = padT + plotH * (1 - getTaSpectralCurve(wl));
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.lineTo(padL + plotW, padT + plotH);
+                sCtx.closePath();
+                sCtx.fillStyle = fillCol;
+                sCtx.fill();
+
+                sCtx.beginPath();
+                for (let px = 0; px <= plotW; px++) {
+                    const wl = minWl + (px / plotW) * spanWl;
+                    const y = padT + plotH * (1 - getTaSpectralCurve(wl));
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.strokeStyle = strokeCol;
+                sCtx.lineWidth = 2.5;
+                sCtx.stroke();
+
+                // Điểm tương tác khi di chuột (hover)
+                const hx = padL + ((taHoverWl - minWl) / spanWl) * plotW;
+                const val = getTaSpectralCurve(taHoverWl);
+                const hy = padT + plotH * (1 - val);
+
+                sCtx.strokeStyle = 'rgba(248, 250, 252, 0.35)';
+                sCtx.setLineDash([3, 3]);
+                sCtx.beginPath();
+                sCtx.moveTo(hx, padT);
+                sCtx.lineTo(hx, padT + plotH);
+                sCtx.stroke();
+                sCtx.setLineDash([]);
+
+                sCtx.beginPath();
+                sCtx.arc(hx, hy, 4.5, 0, Math.PI * 2);
+                sCtx.fillStyle = strokeCol;
+                sCtx.fill();
+
+                const region = getTaRegionName(taHoverWl);
+                const metricLabel = activeTaTab === 'metal'
+                    ? 'Phản xạ tương đối'
+                    : (activeTaTab === 'oxide' ? 'Độ truyền qua Ta₂O₅' : 'Bức xạ nhiệt chuẩn hóa');
+
+                let explain = '';
+                if (activeTaTab === 'metal') {
+                    explain = 'Kim loại Ta⁰ duy trì phản xạ ổn định qua dải UV, khả kiến và cận hồng ngoại';
+                } else if (activeTaTab === 'oxide') {
+                    explain = taHoverWl < 305
+                        ? 'Vùng bờ hấp thụ liên vùng của màng Ta₂O₅ (năng lượng photon cao)'
+                        : 'Màng oxit Ta₂O₅ truyền dẫn quang học ổn định trong vùng khả kiến và NIR';
+                } else {
+                    explain = 'Cường độ bức xạ nhiệt tăng dần về phía bước sóng dài / NIR';
+                }
+
+                taSpecHoverReadout.textContent =
+                    `${Math.round(taHoverWl)} nm (${region}) • ${metricLabel}: ${Math.round(val * 100)}% • ${explain}`;
+            }
+
+            taSpecCanvas.addEventListener('mousemove', (e) => {
+                const rect = taSpecCanvas.getBoundingClientRect();
+                const padL = 36;
+                const padR = 16;
+                const plotW = Math.max(40, rect.width - padL - padR);
+                const relX = Math.min(1, Math.max(0, (e.clientX - rect.left - padL) / plotW));
+                taHoverWl = 200 + relX * 600;
+                drawTaSpectrumChart();
+            });
+
+            taSpecCanvas.addEventListener('mouseleave', () => {
+                taHoverWl = activeTaTab === 'oxide' ? 270 : (activeTaTab === 'alloy' ? 680 : 500);
+                drawTaSpectrumChart();
+            });
+
+            window.addEventListener('resize', drawTaSpectrumChart);
+            drawTaSpectrumChart();
+
+
+            // =========================================================================
+            // 4. PHÒNG THÍ NGHIỆM (CHẾ ĐỘ A: TỤ ĐIỆN Ta / Ta₂O₅ | CHẾ ĐỘ B: NHIỆT & TRƠ)
+            // =========================================================================
+            const btnTaLabA = document.getElementById('btnTaLabA');
+            const btnTaLabB = document.getElementById('btnTaLabB');
+            const taCapPanel = document.getElementById('taCapPanel');
+            const taThermalPanel = document.getElementById('taThermalPanel');
+            const ta73LabNoteCard = document.getElementById('ta73LabNoteCard');
+            const ta73LabLeftTag = document.getElementById('ta73LabLeftTag');
+            const ta73LabRightTag = document.getElementById('ta73LabRightTag');
+
+            const taFormVoltSlider = document.getElementById('taFormVoltSlider');
+            const taFormVoltValue = document.getElementById('taFormVoltValue');
+            const taWorkVoltSlider = document.getElementById('taWorkVoltSlider');
+            const taWorkVoltValue = document.getElementById('taWorkVoltValue');
+            const taCapValSlider = document.getElementById('taCapValSlider');
+            const taCapValValue = document.getElementById('taCapValValue');
+            const taOxThickReadout = document.getElementById('taOxThickReadout');
+            const taChargeEnergyReadout = document.getElementById('taChargeEnergyReadout');
+            const taBreakdownMarginReadout = document.getElementById('taBreakdownMarginReadout');
+
+            const taTempSlider = document.getElementById('taTempSlider');
+            const taTempValue = document.getElementById('taTempValue');
+            const taEnvSelect = document.getElementById('taEnvSelect');
+            const taMeltStatusReadout = document.getElementById('taMeltStatusReadout');
+            const taCorrosionStatusReadout = document.getElementById('taCorrosionStatusReadout');
+
+            const ta73LabCanvas = document.getElementById('ta73LabCanvas');
+            const lCtx = ta73LabCanvas.getContext('2d');
+            const ta73LabWrapper = document.getElementById('ta73-lab-canvas-wrapper');
+
+            let currentTa73LabMode = 'cap'; // 'cap' | 'thermal'
+            let taFormVolt = 80;             // 10 .. 160 V
+            let taWorkVolt = 25;             // 1 .. 120 V
+            let taCapUf = 100;               // 10 .. 470 µF
+            let taTempC = 950;               // 25 .. 3050 °C
+            let taEnvMode = 'acid';          // 'acid' | 'thermal' | 'bio'
+
+            function computeTaCapMetrics() {
+                // Hệ số tăng trưởng oxit anot hóa Ta₂O₅ ước tính ~1,8 nm/V
+                const oxThickNm = Math.round(taFormVolt * 1.8);
+                // Điện tích Q = C * V (µF * V = µC -> đổi ra mC: C_uF * V_V / 1000)
+                const chargeMc = (taCapUf * taWorkVolt) / 1000;
+                // Năng lượng E = 0,5 * C * V^2 (10^-6 F * V^2 = µJ -> đổi ra mJ: 0,5 * C_uF * V_V^2 / 1000)
+                const energyMj = 0.5 * taCapUf * taWorkVolt * taWorkVolt / 1000;
+
+                const stressRatio = taWorkVolt / taFormVolt;
+                let marginLabel = 'An toàn cao • Rò rất thấp';
+                let marginClass = 'text-emerald-300 font-bold';
+                if (stressRatio > 1.0) {
+                    marginLabel = `Quá áp đánh thủng (${Math.round(stressRatio * 100)}% V_f)!`;
+                    marginClass = 'text-rose-400 font-bold';
+                } else if (stressRatio > 0.72) {
+                    marginLabel = `Gần ngưỡng (${Math.round(stressRatio * 100)}% V_f) • Tăng rò`;
+                    marginClass = 'text-amber-300 font-bold';
+                } else {
+                    marginLabel = `An toàn (${Math.round(stressRatio * 100)}% V_f) • Rò thấp`;
+                }
+
+                return {
+                    oxThickNm,
+                    chargeMc,
+                    energyMj,
+                    stressRatio,
+                    marginLabel,
+                    marginClass,
+                    qStr: `${chargeMc.toFixed(2).replace('.', ',')} mC`,
+                    eStr: `${energyMj.toFixed(2).replace('.', ',')} mJ`
+                };
+            }
+
+            function computeTaThermalMetrics() {
+                const meltPointC = 3017;
+                const diffC = meltPointC - taTempC;
+                let meltStr = `Rắn (còn ${diffC} °C tới ~3.017 °C)`;
+                let meltClass = 'text-sky-300 font-bold';
+                if (taTempC >= meltPointC) {
+                    meltStr = `Đạt/vượt nóng chảy (~3.017 °C)`;
+                    meltClass = 'text-amber-300 font-bold';
+                } else if (diffC <= 250) {
+                    meltStr = `Gần nóng chảy (còn ${diffC} °C tới ~3.017 °C)`;
+                    meltClass = 'text-amber-300 font-bold';
+                }
+
+                let corrStr = '';
+                if (taEnvMode === 'acid') {
+                    corrStr = taTempC < 400
+                        ? 'Rất trơ trước HCl / HNO₃ đậm đặc nhờ Ta₂O₅'
+                        : 'Cần kiểm soát điều kiện axit ở nhiệt cao';
+                } else if (taEnvMode === 'thermal') {
+                    corrStr = taTempC < 500
+                        ? 'Bền nhiệt; chú ý hấp thụ khí ở nhiệt độ rất cao'
+                        : 'Nhiệt độ cao: ưu tiên chân không / khí trơ bảo vệ';
+                } else {
+                    corrStr = 'Tương thích sinh học cao, trơ trong dịch cơ thể';
+                }
+
+                return { meltStr, meltClass, corrStr };
+            }
+
+            function updateTa73LabReadouts() {
+                taFormVoltValue.textContent = `${taFormVolt} V`;
+                taWorkVoltValue.textContent = `${taWorkVolt} V`;
+                taCapValValue.textContent = `${taCapUf} µF`;
+
+                const cap = computeTaCapMetrics();
+                taOxThickReadout.textContent = `~${cap.oxThickNm} nm (~1,8 nm/V)`;
+                taChargeEnergyReadout.textContent = `${cap.qStr} • ${cap.eStr}`;
+                taBreakdownMarginReadout.textContent = cap.marginLabel;
+                taBreakdownMarginReadout.className = cap.marginClass;
+
+                taTempValue.textContent = `${taTempC} °C`;
+                const th = computeTaThermalMetrics();
+                taMeltStatusReadout.textContent = th.meltStr;
+                taMeltStatusReadout.className = th.meltClass;
+                taCorrosionStatusReadout.textContent = th.corrStr;
+            }
+
+            btnTaLabA.addEventListener('click', () => {
+                currentTa73LabMode = 'cap';
+                btnTaLabA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-sky-400 text-slate-950 shadow-ta73-cap transition-all cursor-pointer';
+                btnTaLabB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer';
+                taCapPanel.classList.remove('hidden');
+                taThermalPanel.classList.add('hidden');
+                ta73LabNoteCard.innerHTML = '<strong class="text-sky-300">Tụ điện Tantalum (Ta / Ta₂O₅):</strong> Điện áp anot hóa V_f quyết định độ dày lớp oxit điện môi Ta₂O₅; vận hành điện áp làm việc V_w thấp hơn ngưỡng đánh thủng giúp duy trì độ tin cậy cao và dòng rò thấp.';
+                ta73LabLeftTag.textContent = 'CHẾ ĐỘ A: TỤ ĐIỆN Ta / Ta₂O₅ & ĐIỆN ÁP ĐÁNH THỦNG';
+                ta73LabLeftTag.className = 'text-sky-300';
+                ta73LabRightTag.textContent = 'ĐỘ DÀY OXIT, Q = C·V, E = ½CV² & DẠNG SÓNG';
+            });
+
+            btnTaLabB.addEventListener('click', () => {
+                currentTa73LabMode = 'thermal';
+                btnTaLabB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-amber-400 text-slate-950 shadow-ta73-thermal transition-all cursor-pointer';
+                btnTaLabA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-sky-300 hover:text-white transition-all cursor-pointer';
+                taThermalPanel.classList.remove('hidden');
+                taCapPanel.classList.add('hidden');
+                ta73LabNoteCard.innerHTML = '<strong class="text-amber-300">Độ bền nhiệt (~3.017 °C) &amp; Trơ hóa học:</strong> Tantalum giữ trạng thái rắn tới ~3.017 °C và chống ăn mòn tốt nhờ lớp Ta₂O₅ thụ động, song ở nhiệt độ rất cao trong không khí cần môi trường bảo vệ phù hợp.';
+                ta73LabLeftTag.textContent = 'CHẾ ĐỘ B: ĐỘ BỀN NHIỆT (25–3.050 °C) & TRƠ HÓA HỌC';
+                ta73LabLeftTag.className = 'text-amber-300';
+                ta73LabRightTag.textContent = 'NGƯỠNG ~3.017 °C, MÀNG Ta₂O₅ & ĐƯỜNG ĐÁP ỨNG';
+            });
+
+            taFormVoltSlider.addEventListener('input', (e) => {
+                taFormVolt = parseInt(e.target.value, 10);
+                updateTa73LabReadouts();
+            });
+            taWorkVoltSlider.addEventListener('input', (e) => {
+                taWorkVolt = parseInt(e.target.value, 10);
+                updateTa73LabReadouts();
+            });
+            taCapValSlider.addEventListener('input', (e) => {
+                taCapUf = parseInt(e.target.value, 10);
+                updateTa73LabReadouts();
+            });
+            taTempSlider.addEventListener('input', (e) => {
+                taTempC = parseInt(e.target.value, 10);
+                updateTa73LabReadouts();
+            });
+            taEnvSelect.addEventListener('change', (e) => {
+                taEnvMode = e.target.value;
+                updateTa73LabReadouts();
+            });
+
+            function resizeTa73LabCanvas() {
+                const rect = ta73LabWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                ta73LabCanvas.width = rect.width * dpr;
+                ta73LabCanvas.height = rect.height * dpr;
+                lCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeTa73LabCanvas);
+            resizeTa73LabCanvas();
+
+            function renderTa73Lab(timestamp) {
+                const dpr = window.devicePixelRatio || 1;
+                const width = ta73LabCanvas.width / dpr;
+                const height = ta73LabCanvas.height / dpr;
+                if (width === 0 || height === 0) {
+                    requestAnimationFrame(renderTa73Lab);
+                    return;
+                }
+
+                lCtx.clearRect(0, 0, width, height);
+
+                if (currentTa73LabMode === 'cap') {
+                    const cap = computeTaCapMetrics();
+                    const padX = 24;
+                    const topY = 26;
+                    const totalW = Math.max(150, width - padX * 2);
+                    const cellW = Math.min(230, totalW * 0.44);
+                    const cellH = Math.max(115, height - 115);
+
+                    // 1. Sơ đồ mặt cắt tụ điện Ta / lớp oxit Ta₂O₅ / điện cực đối diện
+                    lCtx.fillStyle = 'rgba(15, 23, 42, 0.9)';
+                    lCtx.strokeStyle = 'rgba(56, 189, 248, 0.4)';
+                    lCtx.lineWidth = 1.5;
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, topY, cellW, cellH, 12);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    // Bản cực Tantalum (Ta) bên trái
+                    const taPlateW = Math.max(16, cellW * 0.22);
+                    lCtx.fillStyle = 'rgba(56, 189, 248, 0.45)';
+                    lCtx.fillRect(padX + 12, topY + 18, taPlateW, cellH - 36);
+
+                    // Lớp điện môi Ta₂O₅ (độ dày tỉ lệ với điện áp tạo màng V_f)
+                    const oxRatio = (taFormVolt - 10) / 150;
+                    const oxW = Math.max(10, Math.min(cellW * 0.34, 10 + oxRatio * (cellW * 0.24)));
+                    const oxX = padX + 12 + taPlateW;
+                    lCtx.fillStyle = cap.stressRatio > 1.0
+                        ? 'rgba(244, 63, 94, 0.45)'
+                        : 'rgba(129, 140, 248, 0.48)';
+                    lCtx.fillRect(oxX, topY + 18, oxW, cellH - 36);
+
+                    // Điện cực đối diện / catốt rắn bên phải
+                    const catX = oxX + oxW + 8;
+                    const catW = Math.max(14, padX + cellW - 12 - catX);
+                    if (catW > 8) {
+                        lCtx.fillStyle = 'rgba(245, 158, 11, 0.35)';
+                        lCtx.fillRect(catX, topY + 18, catW, cellH - 36);
+                    }
+
+                    // 2. Dạng sóng điện áp & tích điện tương ứng bên phải
+                    const waveX = padX + cellW + 18;
+                    const waveW = Math.max(90, width - waveX - padX);
+                    if (waveW > 80) {
+                        lCtx.fillStyle = 'rgba(15, 23, 42, 0.9)';
+                        lCtx.strokeStyle = 'rgba(129, 140, 248, 0.35)';
+                        lCtx.beginPath();
+                        lCtx.roundRect(waveX, topY, waveW, cellH, 12);
+                        lCtx.fill();
+                        lCtx.stroke();
+
+                        const ampScale = Math.min(1, taWorkVolt / 120);
+                        const phase = timestamp * 0.004;
+                        lCtx.beginPath();
+                        for (let i = 0; i <= 60; i++) {
+                            const frac = i / 60;
+                            const px = waveX + 10 + frac * (waveW - 20);
+                            const sVal = Math.sin(frac * Math.PI * 3 - phase) * (0.35 + 0.55 * ampScale);
+                            const py = topY + cellH * 0.5 - sVal * (cellH * 0.34);
+                            if (i === 0) lCtx.moveTo(px, py);
+                            else lCtx.lineTo(px, py);
+                        }
+                        lCtx.strokeStyle = cap.stressRatio > 1.0 ? '#fb7185' : '#38bdf8';
+                        lCtx.lineWidth = 2.2;
+                        lCtx.stroke();
+                    }
+
+                    lCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'left';
+                    lCtx.fillStyle = '#7dd3fc';
+                    lCtx.fillText(
+                        `Ta₂O₅ ~${cap.oxThickNm} nm (V_f=${taFormVolt}V) • V_w=${taWorkVolt}V • C=${taCapUf}µF`,
+                        padX,
+                        topY + cellH + 22
+                    );
+
+                    lCtx.fillStyle = cap.stressRatio > 1.0 ? '#fda4af' : '#c7d2fe';
+                    lCtx.fillText(
+                        `Q = ${cap.qStr}  •  E = ${cap.eStr}  •  ${cap.marginLabel.toUpperCase()}`,
+                        padX,
+                        topY + cellH + 38
+                    );
+                } else {
+                    const th = computeTaThermalMetrics();
+                    const padX = 24;
+                    const topY = 28;
+                    const barW = Math.max(130, width - padX * 2);
+
+                    // Thanh 1: Nhiệt độ thử nghiệm so với ngưỡng nóng chảy Ta (~3.017 °C)
+                    const tempBarY = topY + 26;
+                    const tempFrac = Math.min(1, Math.max(0.02, taTempC / 3050));
+                    lCtx.fillStyle = 'rgba(30, 41, 59, 0.9)';
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, tempBarY, barW, 24, 8);
+                    lCtx.fill();
+
+                    lCtx.fillStyle = taTempC >= 3017
+                        ? 'rgba(244, 63, 94, 0.8)'
+                        : 'rgba(245, 158, 11, 0.75)';
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, tempBarY, Math.max(8, barW * tempFrac), 24, 8);
+                    lCtx.fill();
+
+                    // Vạch mốc ~3.017 °C
+                    const meltX = padX + (3017 / 3050) * barW;
+                    lCtx.strokeStyle = '#38bdf8';
+                    lCtx.lineWidth = 2;
+                    lCtx.beginPath();
+                    lCtx.moveTo(meltX, tempBarY - 5);
+                    lCtx.lineTo(meltX, tempBarY + 29);
+                    lCtx.stroke();
+
+                    // Thanh 2: Chỉ số ổn định màng thụ động Ta₂O₅ theo môi trường & nhiệt độ
+                    const stabBarY = tempBarY + 86;
+                    const envPenalty = taEnvMode === 'acid' ? 0.14 : (taEnvMode === 'thermal' ? 0.22 : 0.08);
+                    const stabScore = Math.max(0.12, Math.min(1, 0.98 - (taTempC / 3050) * 0.45 - envPenalty));
+                    lCtx.fillStyle = 'rgba(30, 41, 59, 0.9)';
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, stabBarY, barW, 24, 8);
+                    lCtx.fill();
+
+                    lCtx.fillStyle = 'rgba(56, 189, 248, 0.72)';
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, stabBarY, Math.max(8, barW * stabScore), 24, 8);
+                    lCtx.fill();
+
+                    lCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'left';
+                    lCtx.fillStyle = '#fde68a';
+                    lCtx.fillText(
+                        `NHIỆT ĐỘ: ${taTempC}°C / 3.050°C (MỐC ~3.017°C) • ${th.meltStr.toUpperCase()}`,
+                        padX,
+                        topY + 14
+                    );
+
+                    lCtx.fillStyle = '#7dd3fc';
+                    lCtx.fillText(
+                        `MÔI TRƯỜNG: ${taEnvMode.toUpperCase()} • ${th.corrStr.toUpperCase()}`,
+                        padX,
+                        stabBarY - 12
+                    );
+                }
+
+                requestAnimationFrame(renderTa73Lab);
+            }
+
+            updateTa73LabReadouts();
+            requestAnimationFrame(renderTa73Lab);
+
+
+            // =========================================================================
+            // 5. BÀI TRẮC NGHIỆM 3 CÂU HỎI VỀ TANTALUM (Ta - 73)
+            // =========================================================================
+            const ta73QuizData = [
+                {
+                    question: '1. Tantalum (Ta, Z = 73) có số hiệu nguyên tử, cấu hình electron và các tính chất đặc trưng nào?',
+                    options: [
+                        'Số hiệu Z = 73, cấu hình [Xe] 4f¹⁴ 5d³ 6s², khối lượng riêng ~16,69 g/cm³ và nhiệt độ nóng chảy rất cao ~3.017 °C',
+                        'Số hiệu Z = 73, cấu hình [Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁶, là khí hiếm nhẹ ở điều kiện thường',
+                        'Số hiệu Z = 43, cấu hình [Kr] 4d⁵ 5s², nóng chảy dưới 300 °C và dễ hòa tan trong nước'
+                    ],
+                    correct: 0,
+                    explanation: 'Chính xác! Tantalum có Z = 73 (~180,948 u), cấu hình [Xe] 4f¹⁴ 5d³ 6s² (K:2, L:8, M:18, N:32, O:11, P:2), khối lượng riêng ~16,69 g/cm³ và nhiệt độ nóng chảy ~3.017 °C.'
+                },
+                {
+                    question: '2. Tantalum được phát hiện năm 1802 bởi ai và vì sao lại có khả năng chống ăn mòn axit mạnh rất tốt?',
+                    options: [
+                        'Anders Gustaf Ekeberg (1802), đặt theo Tantalus; chống ăn mòn tốt nhờ lớp màng oxit thụ động Ta₂O₅ dày đặc, bền vững',
+                        'Humphry Davy (1802), chống ăn mòn vì không thể tạo hợp chất oxit',
+                        'Marie Curie (1802), chống ăn mòn do tính phóng xạ alpha mạnh'
+                    ],
+                    correct: 0,
+                    explanation: 'Đúng vậy! Anders Gustaf Ekeberg phát hiện Tantalum năm 1802 (gợi tên Tantalus); kim loại bền ăn mòn nhờ lớp màng oxit thụ động Ta₂O₅ bảo vệ bề mặt.'
+                },
+                {
+                    question: '3. Trong công nghiệp và đời sống, Tantalum nổi bật ở những ứng dụng nào?',
+                    options: [
+                        'Tụ điện rắn điện dung lớn/dòng rò thấp (màng Ta₂O₅), thiết bị hóa chất chống ăn mòn, siêu hợp kim chịu nhiệt (~3.017 °C) và cấy ghép y sinh',
+                        'Chỉ dùng làm thuốc nhuộm vải sợi tự nhiên và chất làm lạnh tủ lạnh gia dụng',
+                        'Chỉ dùng làm dây dẫn điện dân dụng thay đồng vì giá thành rẻ nhất'
+                    ],
+                    correct: 0,
+                    explanation: 'Tuyệt vời! Tantalum được dùng rộng rãi trong tụ điện rắn Ta₂O₅ nhỏ gọn, thiết bị hóa chất chống ăn mòn, siêu hợp kim chịu nhiệt và cấy ghép y sinh tương thích cao.'
+                }
+            ];
+
+            const ta73QuizContainer = document.getElementById('ta73QuizContainer');
+            const ta73QuizScore = document.getElementById('ta73QuizScore');
+            const resetTa73QuizBtn = document.getElementById('resetTa73QuizBtn');
+            let ta73QuizAnswers = [null, null, null];
+
+            function renderTa73Quiz() {
+                ta73QuizContainer.innerHTML = '';
+                let score = 0;
+                ta73QuizAnswers.forEach((ans, idx) => {
+                    if (ans === ta73QuizData[idx].correct) score++;
+                });
+                ta73QuizScore.textContent = `${score} / ${ta73QuizData.length}`;
+
+                ta73QuizData.forEach((q, qIdx) => {
+                    const card = document.createElement('div');
+                    card.className = 'p-5 rounded-2xl bg-slate-950/90 border border-slate-800 flex flex-col justify-between space-y-4';
+
+                    const title = document.createElement('h4');
+                    title.className = 'font-bold text-white text-sm sm:text-base leading-snug';
+                    title.textContent = q.question;
+                    card.appendChild(title);
+
+                    const optsBox = document.createElement('div');
+                    optsBox.className = 'space-y-2';
+
+                    q.options.forEach((optText, oIdx) => {
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        const chosen = ta73QuizAnswers[qIdx];
+                        const answered = chosen !== null;
+
+                        let cls = 'w-full text-left p-3 rounded-xl border text-xs sm:text-sm transition-all cursor-pointer ';
+                        if (!answered) {
+                            cls += 'bg-slate-900/90 border-slate-800 hover:border-sky-400/60 text-slate-200';
+                        } else if (oIdx === q.correct) {
+                            cls += 'bg-emerald-950/75 border-emerald-400 text-emerald-200 font-semibold';
+                        } else if (oIdx === chosen) {
+                            cls += 'bg-rose-950/75 border-rose-500 text-rose-200';
+                        } else {
+                            cls += 'bg-slate-900/40 border-slate-800/60 text-slate-500';
+                        }
+
+                        btn.className = cls;
+                        btn.textContent = optText;
+                        btn.disabled = answered;
+                        btn.addEventListener('click', () => {
+                            ta73QuizAnswers[qIdx] = oIdx;
+                            renderTa73Quiz();
+                        });
+                        optsBox.appendChild(btn);
+                    });
+
+                    card.appendChild(optsBox);
+
+                    const fb = document.createElement('div');
+                    if (ta73QuizAnswers[qIdx] !== null) {
+                        const ok = ta73QuizAnswers[qIdx] === q.correct;
+                        fb.className = `p-3 rounded-xl text-xs leading-relaxed ${
+                            ok
+                                ? 'bg-emerald-500/10 border border-emerald-500/30 text-emerald-300'
+                                : 'bg-rose-500/10 border border-rose-500/30 text-rose-300'
+                        }`;
+                        fb.innerHTML = `<strong>${ok ? 'Chính xác!' : 'Chưa đúng!'}</strong> ${q.explanation}`;
+                    } else {
+                        fb.className = 'text-[11px] font-mono text-slate-500';
+                        fb.textContent = 'Nhấp vào một đáp án để chấm điểm tự động và xem giải thích chi tiết.';
+                    }
+                    card.appendChild(fb);
+
+                    ta73QuizContainer.appendChild(card);
+                });
+            }
+
+            resetTa73QuizBtn.addEventListener('click', () => {
+                ta73QuizAnswers = [null, null, null];
+                renderTa73Quiz();
+            });
+
+            renderTa73Quiz();
+        });
+    </script>
+</body>
+</html>
